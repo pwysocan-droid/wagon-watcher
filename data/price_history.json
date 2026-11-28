@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:59:42.795898+00:00",
+  "generated_at": "2026-11-28T14:05:54.251128+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -183,7 +183,7 @@
         "all_time_high": 50987,
         "total_drop_pct": -11.2,
         "n_observations": 19,
-        "days_observed": 167
+        "days_observed": 168
       }
     },
     "W1KZH6AB9NB055261": {
@@ -291,7 +291,7 @@
         "all_time_high": 51983,
         "total_drop_pct": -2.0,
         "n_observations": 18,
-        "days_observed": 125
+        "days_observed": 126
       }
     },
     "W1KLH6FB0RA056051": {
@@ -507,7 +507,7 @@
         "all_time_high": 73900,
         "total_drop_pct": -1.06,
         "n_observations": 7,
-        "days_observed": 84
+        "days_observed": 85
       }
     },
     "W1KLH6FB9SA151505": {
@@ -550,7 +550,7 @@
         "all_time_high": 78939,
         "total_drop_pct": -6.83,
         "n_observations": 5,
-        "days_observed": 83
+        "days_observed": 84
       }
     },
     "W1KZH6AB5PB118889": {
@@ -773,7 +773,7 @@
         "all_time_high": 43690,
         "total_drop_pct": -0.69,
         "n_observations": 5,
-        "days_observed": 52
+        "days_observed": 53
       }
     },
     "W1KLH6FB3RA026199": {
@@ -1279,7 +1279,7 @@
         "all_time_high": 55783,
         "total_drop_pct": -1.05,
         "n_observations": 2,
-        "days_observed": 45
+        "days_observed": 46
       }
     },
     "W1KLH6FB4RA026101": {
@@ -1335,7 +1335,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 44
+        "days_observed": 45
       }
     },
     "W1KZH6ABXPB101554": {
@@ -1528,29 +1528,6 @@
         "days_observed": 37
       }
     },
-    "W1KLH6FBXRA026247": {
-      "year": 2024,
-      "trim": "E450S4",
-      "dealer": "Mercedes-Benz of Hanover",
-      "first_seen_at": "2026-10-21T14:51:44.908745+00:00",
-      "current_price": 63054,
-      "current_mileage": 33646,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-10-21T14:51:44.908745+00:00",
-          "price": 63054,
-          "mileage": 33646
-        }
-      ],
-      "stats": {
-        "all_time_low": 63054,
-        "all_time_high": 63054,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 37
-      }
-    },
     "W1KLH6FB5SA134071": {
       "year": 2025,
       "trim": "E450S4",
@@ -1682,7 +1659,7 @@
         "all_time_high": 39995,
         "total_drop_pct": -0.5,
         "n_observations": 4,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB9NB031459": {
@@ -2057,7 +2034,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of North Haven",
       "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 72370,
+      "current_price": 71827,
       "current_mileage": 18000,
       "status": "active",
       "observations": [
@@ -2070,13 +2047,18 @@
           "observed_at": "2026-11-24T20:44:13.627989+00:00",
           "price": 72370,
           "mileage": 18000
+        },
+        {
+          "observed_at": "2026-11-28T14:05:48.091547+00:00",
+          "price": 71827,
+          "mileage": 18000
         }
       ],
       "stats": {
-        "all_time_low": 72370,
+        "all_time_low": 71827,
         "all_time_high": 73989,
-        "total_drop_pct": -2.19,
-        "n_observations": 2,
+        "total_drop_pct": -2.92,
+        "n_observations": 3,
         "days_observed": 7
       }
     },
@@ -2156,7 +2138,7 @@
         "all_time_high": 56790,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB1PB138234": {
@@ -2304,7 +2286,7 @@
         "all_time_high": 57995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 3
+        "days_observed": 4
       }
     },
     "W1KZH6AB8PB099562": {
@@ -2332,7 +2314,7 @@
         "all_time_high": 52000,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 3
+        "days_observed": 4
       }
     },
     "W1KZH6AB9PB123187": {
@@ -2340,7 +2322,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of New Rochelle",
       "first_seen_at": "2026-11-25T13:37:46.670165+00:00",
-      "current_price": 57991,
+      "current_price": 57001,
       "current_mileage": 26872,
       "status": "active",
       "observations": [
@@ -2348,14 +2330,19 @@
           "observed_at": "2026-11-25T13:37:46.670165+00:00",
           "price": 57991,
           "mileage": 26872
+        },
+        {
+          "observed_at": "2026-11-28T14:05:48.091547+00:00",
+          "price": 57001,
+          "mileage": 26872
         }
       ],
       "stats": {
-        "all_time_low": 57991,
+        "all_time_low": 57001,
         "all_time_high": 57991,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 2
+        "total_drop_pct": -1.71,
+        "n_observations": 2,
+        "days_observed": 3
       }
     },
     "W1KLH6FB0SA168886": {
