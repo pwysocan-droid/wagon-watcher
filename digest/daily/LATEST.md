@@ -1,20 +1,21 @@
 # mb-wagon-watcher · daily digest
 
-**2026-11-27** · 05:00 PT snapshot
+**2026-11-28** · 05:00 PT snapshot
 
-`Generated: 2026-11-27T20:52:11Z`
+`Generated: 2026-11-28T19:42:44Z`
 
 ---
 
 ## § Population
 
-**Population:** 36 active (-2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 38 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FB5SA136418 — MB West Covina, CA — $69,655 (-$101 / -0.14%)
+- W1KZH6AB9PB123187 — MB New Rochelle, NY — $57,001 (-$990 / -1.71%)
+- W1KLH6FB5SA107386 — MB North Haven, CT — $71,827 (-$543 / -0.75%)
 
 ---
 
@@ -26,7 +27,7 @@
 - W1KZH6AB4NB056172 — — — $50,900 (down from $54,494 floor)
 - WDDZH6JB3LA707763 — MB Columbus, GA — $43,390 (down from $43,690 floor)
 
-_… and 16 more at floor._
+_… and 17 more at floor._
 
 ---
 
@@ -65,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-11-27T20:52:11Z`
+`mb-wagon-watcher · digest_daily.py · 2026-11-28T19:42:44Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
