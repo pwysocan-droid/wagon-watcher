@@ -1,21 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-11-28** · 05:00 PT snapshot
+**2026-11-29** · 05:00 PT snapshot
 
-`Generated: 2026-11-28T19:42:44Z`
+`Generated: 2026-11-29T20:07:38Z`
 
 ---
 
 ## § Population
 
-**Population:** 38 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 41 active (+3 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KZH6AB9PB123187 — MB New Rochelle, NY — $57,001 (-$990 / -1.71%)
-- W1KLH6FB5SA107386 — MB North Haven, CT — $71,827 (-$543 / -0.75%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -39,6 +38,7 @@ _No anomalies detected in the last 24h._
 
 ## § Watchlist matches
 
+- W1KLH6FB9SA162908 — MB Ontario, CA — $67,984
 - W1KLH6FB5SA129436 — MB Richmond, VA — $66,974
 
 ---
@@ -47,8 +47,8 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
-- `…136418` · MB West Covina, CA · $69,655 · 7,920 mi · fails: price > $68,000 · pct 8s
-- `…035791` · Park Place Motorcars …, TX · $53,775 · 4,808 mi · fails: year 2022 < 2024 · pct 12l
+- `…035791` · Park Place Motorcars …, TX · $53,775 · 4,808 mi · fails: year 2022 < 2024 · pct 11l
+- `…136418` · MB West Covina, CA · $69,655 · 7,920 mi · fails: price > $68,000 · pct 11s
 
 ---
 
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-11-28T19:42:44Z`
+`mb-wagon-watcher · digest_daily.py · 2026-11-29T20:07:38Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
