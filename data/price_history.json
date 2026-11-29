@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:41:43.451956+00:00",
+  "generated_at": "2026-11-29T02:40:06.541327+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -52,7 +52,7 @@
       "first_seen_at": "2026-04-26T15:50:37.492543+00:00",
       "current_price": 80345,
       "current_mileage": 6174,
-      "status": "gone",
+      "status": "reappeared",
       "observations": [
         {
           "observed_at": "2026-04-26T15:50:37.492543+00:00",
@@ -454,7 +454,7 @@
         "all_time_high": 75225,
         "total_drop_pct": -0.14,
         "n_observations": 29,
-        "days_observed": 119
+        "days_observed": 120
       }
     },
     "W1KLH6FB6SA164745": {
@@ -669,7 +669,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 63
+        "days_observed": 64
       }
     },
     "W1KLH6FB2SA159333": {
@@ -730,7 +730,7 @@
         "all_time_high": 53216,
         "total_drop_pct": -3.32,
         "n_observations": 3,
-        "days_observed": 53
+        "days_observed": 54
       }
     },
     "WDDZH6JB3LA707763": {
@@ -1251,7 +1251,7 @@
         "all_time_high": 57998,
         "total_drop_pct": -2.77,
         "n_observations": 15,
-        "days_observed": 46
+        "days_observed": 47
       }
     },
     "W1KZH6AB6PB147527": {
@@ -2115,7 +2115,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -0.62,
         "n_observations": 2,
-        "days_observed": 5
+        "days_observed": 6
       }
     },
     "W1KZH6AB9PB179128": {
@@ -2171,7 +2171,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB2PB177513": {
@@ -2194,7 +2194,7 @@
         "all_time_high": 56587,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KLH6FB6SA156998": {
@@ -2217,7 +2217,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KLH6FB0SA140179": {
@@ -2245,7 +2245,7 @@
         "all_time_high": 74338,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB2MA971042": {
@@ -2268,7 +2268,7 @@
         "all_time_high": 45998,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB3PB173020": {
@@ -2460,6 +2460,29 @@
       "stats": {
         "all_time_low": 50895,
         "all_time_high": 50895,
+        "total_drop_pct": 0.0,
+        "n_observations": 1,
+        "days_observed": 0
+      }
+    },
+    "W1KZH6AB1PB167927": {
+      "year": 2023,
+      "trim": "E450S4",
+      "dealer": "Mercedes-Benz of Palm Beach",
+      "first_seen_at": "2026-11-29T02:39:53.512278+00:00",
+      "current_price": 63995,
+      "current_mileage": 11922,
+      "status": "active",
+      "observations": [
+        {
+          "observed_at": "2026-11-29T02:39:53.512278+00:00",
+          "price": 63995,
+          "mileage": 11922
+        }
+      ],
+      "stats": {
+        "all_time_low": 63995,
+        "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
         "days_observed": 0
