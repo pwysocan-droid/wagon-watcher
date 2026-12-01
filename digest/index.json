@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:32:22.056466+00:00",
+  "generated_at": "2026-12-01T01:27:21.723866+00:00",
   "weekly": [
     {
       "label": "2026-W48",
@@ -171,6 +171,12 @@
     }
   ],
   "daily": [
+    {
+      "label": "2026-12-01",
+      "href": "https://wagon-watcher.vercel.app/digest/daily/2026-12-01.md",
+      "api_url": "https://wagon-watcher.vercel.app/api/digest?date=2026-12-01",
+      "size_bytes": 2882
+    },
     {
       "label": "2026-11-29",
       "href": "https://wagon-watcher.vercel.app/digest/daily/2026-11-29.md",
