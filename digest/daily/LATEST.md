@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-01** · 05:00 PT snapshot
+**2026-12-02** · 05:00 PT snapshot
 
-`Generated: 2026-12-01T01:27:21Z`
+`Generated: 2026-12-02T10:24:37Z`
 
 ---
 
 ## § Population
 
-**Population:** 39 active (-2 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 39 active (no change since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
@@ -32,10 +32,7 @@ _… and 16 more at floor._
 
 ## § Anomalies
 
-- VIN `W1KLH6FB4SA129881` moved between dealers (intra-network transfer)
-- VIN `W1KLH6FB2RA026193` moved between dealers (intra-network transfer)
-- VIN `W1KLH6FB3TA197445` moved between dealers (intra-network transfer)
-- VIN `W1KZH6AB4NB056172` moved between dealers (intra-network transfer)
+_No anomalies detected in the last 24h._
 
 ---
 
@@ -68,7 +65,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-01T01:27:21Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-02T10:24:37Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
