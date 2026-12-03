@@ -1,20 +1,23 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-02** · 05:00 PT snapshot
+**2026-12-03** · 05:00 PT snapshot
 
-`Generated: 2026-12-02T10:24:37Z`
+`Generated: 2026-12-03T14:44:42Z`
 
 ---
 
 ## § Population
 
-**Population:** 39 active (no change since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 42 active (no change since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-_No price moves vs. start of today (UTC)._
+- W1KLH6FBXSA113569 — MB Northlake, NC — $69,993 (-$559 / -0.79%)
+- W1KLH6FB3TA197445 — MB Chantilly, VA — $79,895 (-$600 / -0.75%)
+- W1KLH6FB6SA161036 — MB Palm Beach, FL — $72,500 (-$495 / -0.68%)
+- W1KZH6AB2PB177513 — MB Charleston, SC — $56,526 (-$61 / -0.11%)
 
 ---
 
@@ -45,9 +48,7 @@ _No anomalies detected in the last 24h._
 
 ## § Near-miss
 
-_Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
-
-- `…035791` · Park Place Motorcars …, TX · $53,775 · 4,808 mi · fails: year 2022 < 2024 · pct 11l
+_None — no single-criterion misses at ≤15th pct._
 
 ---
 
@@ -65,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-02T10:24:37Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-03T14:44:42Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
