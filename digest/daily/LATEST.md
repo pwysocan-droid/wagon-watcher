@@ -1,29 +1,29 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-03** · 05:00 PT snapshot
+**2026-12-04** · 05:00 PT snapshot
 
-`Generated: 2026-12-03T14:44:42Z`
+`Generated: 2026-12-04T20:29:51Z`
 
 ---
 
 ## § Population
 
-**Population:** 42 active (no change since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 45 active (+3 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FBXSA113569 — MB Northlake, NC — $69,993 (-$559 / -0.79%)
-- W1KLH6FB3TA197445 — MB Chantilly, VA — $79,895 (-$600 / -0.75%)
-- W1KLH6FB6SA161036 — MB Palm Beach, FL — $72,500 (-$495 / -0.68%)
-- W1KZH6AB2PB177513 — MB Charleston, SC — $56,526 (-$61 / -0.11%)
+- W1KLH6FB0SA168886 — MB Nanuet, NY — $73,448 (-$1,161 / -1.56%)
+- W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $44,832 (-$444 / -0.98%)
+- W1KZH6AB5PB170393 — MB Latham, NY — $55,000 (+$500 / +0.92%)
+- W1KZH6ABXPB167117 — MB Pleasanton, CA — $54,483 (-$499 / -0.91%)
 
 ---
 
 ## § Floor watch
 
-- W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $45,276 (down from $50,987 floor)
+- W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $44,832 (down from $50,987 floor)
 - W1KLH6FB9SA151505 — R B M of Alpharetta, GA — $73,550 (down from $78,939 floor)
 - W1KZH6AB5PB149060 — R B M of Alpharetta, GA — $59,590 (down from $60,952 floor)
 - W1KZH6AB4NB056172 — MB Elmbrook, WI — $50,900 (down from $54,494 floor)
@@ -48,7 +48,10 @@ _No anomalies detected in the last 24h._
 
 ## § Near-miss
 
-_None — no single-criterion misses at ≤15th pct._
+_Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
+
+- `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 7s
+- `…094302` · Loeber Motors, IL · $71,900 · 4,467 mi · fails: price > $68,000 · pct 12s
 
 ---
 
@@ -66,7 +69,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-03T14:44:42Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-04T20:29:51Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
