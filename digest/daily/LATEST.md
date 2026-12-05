@@ -1,23 +1,21 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-04** · 05:00 PT snapshot
+**2026-12-05** · 05:00 PT snapshot
 
-`Generated: 2026-12-04T20:29:51Z`
+`Generated: 2026-12-05T20:03:51Z`
 
 ---
 
 ## § Population
 
-**Population:** 45 active (+3 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 46 active (+1 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FB0SA168886 — MB Nanuet, NY — $73,448 (-$1,161 / -1.56%)
-- W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $44,832 (-$444 / -0.98%)
-- W1KZH6AB5PB170393 — MB Latham, NY — $55,000 (+$500 / +0.92%)
-- W1KZH6ABXPB167117 — MB Pleasanton, CA — $54,483 (-$499 / -0.91%)
+- W1KLH6FBXSA136771 — MB West Chester, PA — $73,481 (-$400 / -0.54%)
+- W1KLH6FB4RA004485 — MB Birmingham, AL — $76,985 (-$5 / -0.01%)
 
 ---
 
@@ -29,7 +27,7 @@
 - W1KZH6AB4NB056172 — MB Elmbrook, WI — $50,900 (down from $54,494 floor)
 - WDDZH6JB3LA707763 — MB Columbus, GA — $43,390 (down from $43,690 floor)
 
-_… and 16 more at floor._
+_… and 17 more at floor._
 
 ---
 
@@ -69,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-04T20:29:51Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-05T20:03:51Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
