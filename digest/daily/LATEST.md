@@ -1,21 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-05** · 05:00 PT snapshot
+**2026-12-06** · 05:00 PT snapshot
 
-`Generated: 2026-12-05T20:03:51Z`
+`Generated: 2026-12-06T20:02:38Z`
 
 ---
 
 ## § Population
 
-**Population:** 46 active (+1 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 46 active (no change since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FBXSA136771 — MB West Chester, PA — $73,481 (-$400 / -0.54%)
-- W1KLH6FB4RA004485 — MB Birmingham, AL — $76,985 (-$5 / -0.01%)
+- W1KLH6FB6SA128201 — MB Seattle, WA — $71,350 (-$2,733 / -3.69%)
 
 ---
 
@@ -27,7 +26,7 @@
 - W1KZH6AB4NB056172 — MB Elmbrook, WI — $50,900 (down from $54,494 floor)
 - WDDZH6JB3LA707763 — MB Columbus, GA — $43,390 (down from $43,690 floor)
 
-_… and 17 more at floor._
+_… and 18 more at floor._
 
 ---
 
@@ -49,7 +48,7 @@ _No anomalies detected in the last 24h._
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
 - `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 7s
-- `…094302` · Loeber Motors, IL · $71,900 · 4,467 mi · fails: price > $68,000 · pct 12s
+- `…128201` · MB Seattle, WA · $71,350 · 5,134 mi · fails: price > $68,000 · pct 12s
 
 ---
 
@@ -67,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-05T20:03:51Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-06T20:02:38Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
