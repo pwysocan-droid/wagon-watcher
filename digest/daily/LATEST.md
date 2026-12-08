@@ -2,7 +2,7 @@
 
 **2026-12-08** · 05:00 PT snapshot
 
-`Generated: 2026-12-08T01:33:41Z`
+`Generated: 2026-12-08T23:18:04Z`
 
 ---
 
@@ -14,7 +14,8 @@
 
 ## § Movers
 
-_No price moves vs. start of today (UTC)._
+- W1KLH6FBXSA113569 — MB Northlake, NC — $69,554 (-$439 / -0.63%)
+- W1KLH6FB3TA197445 — MB Chantilly, VA — $79,495 (-$400 / -0.50%)
 
 ---
 
@@ -66,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-08T01:33:41Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-08T23:18:04Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
