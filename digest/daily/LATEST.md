@@ -1,20 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-06** · 05:00 PT snapshot
+**2026-12-08** · 05:00 PT snapshot
 
-`Generated: 2026-12-06T20:02:38Z`
+`Generated: 2026-12-08T01:33:41Z`
 
 ---
 
 ## § Population
 
-**Population:** 46 active (no change since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 47 active (no change since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FB6SA128201 — MB Seattle, WA — $71,350 (-$2,733 / -3.69%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-06T20:02:38Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-08T01:33:41Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
