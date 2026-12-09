@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:21:29.345305+00:00",
+  "generated_at": "2026-12-09T11:48:27.203105+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -231,7 +231,7 @@
         "all_time_high": 78939,
         "total_drop_pct": -6.83,
         "n_observations": 5,
-        "days_observed": 94
+        "days_observed": 95
       }
     },
     "W1KZH6AB5PB149060": {
@@ -274,7 +274,7 @@
       "first_seen_at": "2026-09-25T21:43:04.725474+00:00",
       "current_price": 50900,
       "current_mileage": 31281,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-09-25T21:43:04.725474+00:00",
@@ -801,7 +801,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 55
+        "days_observed": 56
       }
     },
     "W1KZH6ABXPB101554": {
@@ -1756,7 +1756,7 @@
         "all_time_high": 57995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 14
+        "days_observed": 15
       }
     },
     "W1KZH6AB8PB099562": {
@@ -1784,7 +1784,7 @@
         "all_time_high": 52000,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 14
+        "days_observed": 15
       }
     },
     "W1KZH6AB9PB123187": {
@@ -1845,7 +1845,7 @@
         "all_time_high": 74609,
         "total_drop_pct": -1.56,
         "n_observations": 2,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KLH6FB6SA128201": {
@@ -1924,7 +1924,7 @@
         "all_time_high": 72995,
         "total_drop_pct": -0.68,
         "n_observations": 2,
-        "days_observed": 10
+        "days_observed": 11
       }
     },
     "W1KZH6AB4PB170787": {
@@ -1932,7 +1932,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Warwick",
       "first_seen_at": "2026-11-28T04:59:30.317519+00:00",
-      "current_price": 50895,
+      "current_price": 49895,
       "current_mileage": 50118,
       "status": "active",
       "observations": [
@@ -1940,14 +1940,19 @@
           "observed_at": "2026-11-28T04:59:30.317519+00:00",
           "price": 50895,
           "mileage": 50118
+        },
+        {
+          "observed_at": "2026-12-09T11:48:19.239706+00:00",
+          "price": 49895,
+          "mileage": 50118
         }
       ],
       "stats": {
-        "all_time_low": 50895,
+        "all_time_low": 49895,
         "all_time_high": 50895,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 10
+        "total_drop_pct": -1.96,
+        "n_observations": 2,
+        "days_observed": 11
       }
     },
     "W1KZH6AB1PB167927": {
@@ -1970,7 +1975,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 9
+        "days_observed": 10
       }
     },
     "W1KLH6FB9SA162908": {
@@ -1993,7 +1998,7 @@
         "all_time_high": 67984,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 9
+        "days_observed": 10
       }
     },
     "W1KLH6FB3RA026297": {
@@ -2001,7 +2006,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Owings Mills",
       "first_seen_at": "2026-11-29T11:02:01.939200+00:00",
-      "current_price": 74990,
+      "current_price": 75500,
       "current_mileage": 4088,
       "status": "active",
       "observations": [
@@ -2009,14 +2014,19 @@
           "observed_at": "2026-11-29T11:02:01.939200+00:00",
           "price": 74990,
           "mileage": 4088
+        },
+        {
+          "observed_at": "2026-12-09T11:48:19.239706+00:00",
+          "price": 75500,
+          "mileage": 4088
         }
       ],
       "stats": {
         "all_time_low": 74990,
-        "all_time_high": 74990,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 9
+        "all_time_high": 75500,
+        "total_drop_pct": 0.68,
+        "n_observations": 2,
+        "days_observed": 10
       }
     },
     "W1KZH6AB9NB029730": {
@@ -2025,21 +2035,26 @@
       "dealer": "Mercedes-Benz of San Luis Obispo",
       "first_seen_at": "2026-12-02T11:03:05.037685+00:00",
       "current_price": 56990,
-      "current_mileage": 10080,
+      "current_mileage": 10113,
       "status": "active",
       "observations": [
         {
           "observed_at": "2026-12-02T11:03:05.037685+00:00",
           "price": 56990,
           "mileage": 10080
+        },
+        {
+          "observed_at": "2026-12-09T11:48:19.239706+00:00",
+          "price": 56990,
+          "mileage": 10113
         }
       ],
       "stats": {
         "all_time_low": 56990,
         "all_time_high": 56990,
         "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 6
+        "n_observations": 2,
+        "days_observed": 7
       }
     },
     "W1KLH6FB5SA094302": {
@@ -2062,7 +2077,7 @@
         "all_time_high": 71900,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KLH6FB0SA137606": {
@@ -2085,7 +2100,7 @@
         "all_time_high": 71981,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KLH6FBXSA136771": {
@@ -2113,7 +2128,7 @@
         "all_time_high": 73881,
         "total_drop_pct": -0.54,
         "n_observations": 2,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KLH6FBXSA162822": {
@@ -2182,7 +2197,7 @@
         "all_time_high": 65222,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB8PB178892": {
@@ -2205,7 +2220,7 @@
         "all_time_high": 56961,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB4PB099607": {
@@ -2228,7 +2243,7 @@
         "all_time_high": 59849,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6ABXPB168817": {
@@ -2320,7 +2335,7 @@
         "all_time_high": 57400,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 2
+        "days_observed": 3
       }
     }
   }
