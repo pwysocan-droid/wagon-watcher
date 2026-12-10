@@ -1,21 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-08** · 05:00 PT snapshot
+**2026-12-10** · 05:00 PT snapshot
 
-`Generated: 2026-12-08T23:18:04Z`
+`Generated: 2026-12-10T02:38:17Z`
 
 ---
 
 ## § Population
 
-**Population:** 47 active (no change since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 46 active (-1 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FBXSA113569 — MB Northlake, NC — $69,554 (-$439 / -0.63%)
-- W1KLH6FB3TA197445 — MB Chantilly, VA — $79,495 (-$400 / -0.50%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -24,8 +23,8 @@
 - W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $44,832 (down from $50,987 floor)
 - W1KLH6FB9SA151505 — R B M of Alpharetta, GA — $73,550 (down from $78,939 floor)
 - W1KZH6AB5PB149060 — R B M of Alpharetta, GA — $59,590 (down from $60,952 floor)
-- W1KZH6AB4NB056172 — MB Elmbrook, WI — $50,900 (down from $54,494 floor)
 - WDDZH6JB3LA707763 — MB Columbus, GA — $43,390 (down from $43,690 floor)
+- W1KZH6AB4PB178727 — Knauz Continental Aut…, IL — $56,517 (down from $57,990 floor)
 
 _… and 18 more at floor._
 
@@ -67,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-08T23:18:04Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-10T02:38:17Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
