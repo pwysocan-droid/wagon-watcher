@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-10** · 05:00 PT snapshot
+**2026-12-11** · 05:00 PT snapshot
 
-`Generated: 2026-12-10T02:38:17Z`
+`Generated: 2026-12-11T05:32:28Z`
 
 ---
 
 ## § Population
 
-**Population:** 46 active (-1 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 46 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
@@ -38,7 +38,6 @@ _No anomalies detected in the last 24h._
 
 ## § Watchlist matches
 
-- W1KLH6FB9SA162908 — MB Ontario, CA — $67,984
 - W1KLH6FB5SA129436 — MB Richmond, VA — $66,974
 
 ---
@@ -48,6 +47,7 @@ _No anomalies detected in the last 24h._
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
 - `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 7s
+- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 7s
 - `…128201` · MB Seattle, WA · $71,350 · 5,134 mi · fails: price > $68,000 · pct 12s
 
 ---
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-10T02:38:17Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-11T05:32:28Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
