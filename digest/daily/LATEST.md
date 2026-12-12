@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-11** · 05:00 PT snapshot
+**2026-12-12** · 05:00 PT snapshot
 
-`Generated: 2026-12-11T05:32:28Z`
+`Generated: 2026-12-12T05:27:46Z`
 
 ---
 
 ## § Population
 
-**Population:** 46 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 49 active (+1 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
@@ -20,11 +20,11 @@ _No price moves vs. start of today (UTC)._
 
 ## § Floor watch
 
-- W1KZH6AB0PB118184 — R B M of Atlanta, Inc., GA — $44,832 (down from $50,987 floor)
 - W1KLH6FB9SA151505 — R B M of Alpharetta, GA — $73,550 (down from $78,939 floor)
 - W1KZH6AB5PB149060 — R B M of Alpharetta, GA — $59,590 (down from $60,952 floor)
 - WDDZH6JB3LA707763 — MB Columbus, GA — $43,390 (down from $43,690 floor)
 - W1KZH6AB4PB178727 — Knauz Continental Aut…, IL — $56,517 (down from $57,990 floor)
+- W1KLH6FB1RA026122 — R B M of Atlanta, Inc., GA — $76,346 (down from $76,849 floor)
 
 _… and 18 more at floor._
 
@@ -38,6 +38,7 @@ _No anomalies detected in the last 24h._
 
 ## § Watchlist matches
 
+- W1KLH6FB9SA162908 — MB Ontario, CA — $67,984
 - W1KLH6FB5SA129436 — MB Richmond, VA — $66,974
 
 ---
@@ -66,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-11T05:32:28Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-12T05:27:46Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
