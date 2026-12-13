@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-12** · 05:00 PT snapshot
+**2026-12-13** · 05:00 PT snapshot
 
-`Generated: 2026-12-12T05:27:46Z`
+`Generated: 2026-12-13T04:04:04Z`
 
 ---
 
 ## § Population
 
-**Population:** 49 active (+1 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 49 active (no change since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
@@ -47,9 +47,9 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
-- `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 7s
-- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 7s
-- `…128201` · MB Seattle, WA · $71,350 · 5,134 mi · fails: price > $68,000 · pct 12s
+- `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 6s
+- `…029730` · MB San Luis Obispo, CA · $56,990 · 10,080 mi · fails: year 2022 < 2024 · pct 10s
+- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 10s
 
 ---
 
@@ -67,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-12T05:27:46Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-13T04:04:04Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
