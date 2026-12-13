@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T06:59:15.292449+00:00",
-  "count": 48,
+  "generated_at": "2026-12-13T22:46:27.749914+00:00",
+  "count": 47,
   "kpis": {
-    "national_pool": 48,
+    "national_pool": 47,
     "within_criteria": 2,
-    "median_asking": 67479,
+    "median_asking": 67984,
     "tier1_alerts_7d": 0
   },
   "listings": [
@@ -25,7 +25,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA135278",
       "status": "active",
       "first_seen": "2026-12-10T17:58:17.806719+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 10,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -34,7 +34,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 2,
+      "days_on_lot": 3,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA135278"
     },
     {
@@ -54,8 +54,8 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB7PB149271",
       "status": "active",
       "first_seen": "2026-12-12T02:25:04.447575+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
-      "fair_price_pct": 25,
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
+      "fair_price_pct": 19,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
       "dealer_site_url": "http://www.fjmercedes.com/",
@@ -83,7 +83,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA162908",
       "status": "active",
       "first_seen": "2026-11-29T11:02:01.939200+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 6,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -94,7 +94,7 @@
       "watchlist_labels": [
         "Within criteria.md"
       ],
-      "days_on_lot": 13,
+      "days_on_lot": 14,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA162908"
     },
     {
@@ -114,7 +114,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXNB081562",
       "status": "active",
       "first_seen": "2026-12-05T16:36:42.458335+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 6,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -123,7 +123,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 7,
+      "days_on_lot": 8,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXNB081562"
     },
     {
@@ -143,7 +143,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB125128",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 39,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -152,7 +152,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB125128"
     },
     {
@@ -172,7 +172,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB1PB138234",
       "status": "active",
       "first_seen": "2026-11-24T00:09:13.050336+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 32,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -201,7 +201,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB167117",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 34,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -210,7 +210,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB167117"
     },
     {
@@ -230,7 +230,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB6SA128201",
       "status": "active",
       "first_seen": "2026-11-26T15:00:58.628185+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 20,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -239,7 +239,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 16,
+      "days_on_lot": 17,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB6SA128201"
     },
     {
@@ -259,7 +259,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA095059",
       "status": "active",
       "first_seen": "2026-12-04T08:20:25.294801+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 6,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -268,7 +268,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 8,
+      "days_on_lot": 9,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA095059"
     },
     {
@@ -288,7 +288,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5RA026219",
       "status": "active",
       "first_seen": "2026-10-21T14:51:44.908745+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 66,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -297,7 +297,7 @@
       "tier1_count": 12,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 52,
+      "days_on_lot": 53,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5RA026219"
     },
     {
@@ -317,7 +317,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB4PB178727",
       "status": "active",
       "first_seen": "2026-10-12T15:49:10.816277+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 31,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -326,7 +326,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 61,
+      "days_on_lot": 62,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB4PB178727"
     },
     {
@@ -346,7 +346,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB4RA004485",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 80,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -355,7 +355,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB4RA004485"
     },
     {
@@ -375,7 +375,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/WDDZH6JB3LA707763",
       "status": "active",
       "first_seen": "2026-10-06T13:47:07.426243+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 2,
       "fair_price_tier": "broad",
       "dealer_site_price": null,
@@ -384,7 +384,7 @@
       "tier1_count": 9,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 67,
+      "days_on_lot": 68,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/WDDZH6JB3LA707763"
     },
     {
@@ -404,7 +404,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB1RA026122",
       "status": "active",
       "first_seen": "2026-10-12T15:49:10.816277+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 79,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -413,7 +413,7 @@
       "tier1_count": 1,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 61,
+      "days_on_lot": 62,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB1RA026122"
     },
     {
@@ -433,7 +433,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA151505",
       "status": "active",
       "first_seen": "2026-09-05T11:18:53.724744+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 58,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -442,7 +442,7 @@
       "tier1_count": 6,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 98,
+      "days_on_lot": 99,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA151505"
     },
     {
@@ -462,8 +462,8 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB5PB149060",
       "status": "active",
       "first_seen": "2026-09-24T17:27:33.514676+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
-      "fair_price_pct": 52,
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
+      "fair_price_pct": 50,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
       "dealer_site_url": "http://www.rbmofalpharetta.com",
@@ -471,7 +471,7 @@
       "tier1_count": 3,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 79,
+      "days_on_lot": 80,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB5PB149060"
     },
     {
@@ -491,7 +491,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA094302",
       "status": "active",
       "first_seen": "2026-12-02T11:03:05.037685+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 24,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -500,7 +500,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 10,
+      "days_on_lot": 11,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA094302"
     },
     {
@@ -520,7 +520,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA162822",
       "status": "active",
       "first_seen": "2026-12-03T13:17:21.805208+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 72,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -529,7 +529,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 9,
+      "days_on_lot": 10,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA162822"
     },
     {
@@ -549,8 +549,8 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB157092",
       "status": "active",
       "first_seen": "2026-12-05T16:36:42.458335+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
-      "fair_price_pct": 42,
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
+      "fair_price_pct": 39,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
       "dealer_site_url": "http://www.mbbhm.com",
@@ -558,7 +558,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 7,
+      "days_on_lot": 8,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB157092"
     },
     {
@@ -578,7 +578,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB101554",
       "status": "active",
       "first_seen": "2026-10-14T20:49:27.992873+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 9,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -587,7 +587,7 @@
       "tier1_count": 21,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 59,
+      "days_on_lot": 60,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB101554"
     },
     {
@@ -607,7 +607,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB8PB178892",
       "status": "active",
       "first_seen": "2026-12-04T08:20:25.294801+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 47,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -616,7 +616,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 8,
+      "days_on_lot": 9,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB8PB178892"
     },
     {
@@ -636,7 +636,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA127766",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 58,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -645,7 +645,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA127766"
     },
     {
@@ -665,7 +665,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB168817",
       "status": "active",
       "first_seen": "2026-12-04T17:13:00.323679+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 19,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -674,37 +674,8 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 8,
+      "days_on_lot": 9,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6ABXPB168817"
-    },
-    {
-      "vin": "W1KZH6AB9PB179128",
-      "year": 2023,
-      "model": "E 450 4MATIC All-Terrain Wagon",
-      "trim": "E450S4",
-      "body_style": "WGN",
-      "exterior_color": "Graphite Grey metallic",
-      "interior_color": "Nut Brown/Black leather",
-      "dealer_name": "Mercedes-Benz of Knoxville",
-      "dealer_state": "TN",
-      "dealer_zip": "37922",
-      "distance_miles": 2183.7146066968903,
-      "mileage_first_seen": 44084,
-      "photo_url": "https://content.homenetiol.com/2003058/2209910/0x0/164df7d08d914bffa68719c7c9a4fd98.jpg",
-      "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB9PB179128",
-      "status": "active",
-      "first_seen": "2026-11-23T12:16:59.485455+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
-      "fair_price_pct": 68,
-      "fair_price_tier": "strict",
-      "dealer_site_price": null,
-      "dealer_site_url": "http://www.mercedesofknoxville.com",
-      "current_price": 56790,
-      "tier1_count": 0,
-      "is_watchlist_match": false,
-      "watchlist_labels": [],
-      "days_on_lot": 19,
-      "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB9PB179128"
     },
     {
       "vin": "W1KZH6AB4PB099607",
@@ -723,7 +694,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB4PB099607",
       "status": "active",
       "first_seen": "2026-12-04T08:20:25.294801+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 84,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -732,7 +703,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 8,
+      "days_on_lot": 9,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB4PB099607"
     },
     {
@@ -752,7 +723,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB173020",
       "status": "active",
       "first_seen": "2026-11-24T10:11:21.704143+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 85,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -761,7 +732,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 18,
+      "days_on_lot": 19,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB3PB173020"
     },
     {
@@ -781,7 +752,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB3TA197445",
       "status": "active",
       "first_seen": "2026-10-24T18:43:05.622848+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 89,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -790,7 +761,7 @@
       "tier1_count": 4,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 49,
+      "days_on_lot": 50,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB3TA197445"
     },
     {
@@ -810,7 +781,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA129436",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 2,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -821,7 +792,7 @@
       "watchlist_labels": [
         "Within criteria.md"
       ],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB5SA129436"
     },
     {
@@ -841,7 +812,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB2RA026193",
       "status": "active",
       "first_seen": "2026-11-20T18:29:17.756973+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 88,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -850,7 +821,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 22,
+      "days_on_lot": 23,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB2RA026193"
     },
     {
@@ -870,7 +841,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB6RA026262",
       "status": "active",
       "first_seen": "2026-10-21T14:51:44.908745+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 63,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -879,7 +850,7 @@
       "tier1_count": 9,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 52,
+      "days_on_lot": 53,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB6RA026262"
     },
     {
@@ -899,7 +870,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA113569",
       "status": "active",
       "first_seen": "2026-11-22T22:25:42.954655+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 19,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -908,7 +879,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 20,
+      "days_on_lot": 21,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA113569"
     },
     {
@@ -928,7 +899,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB4RA026101",
       "status": "active",
       "first_seen": "2026-10-13T17:51:25.914227+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 96,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -937,7 +908,7 @@
       "tier1_count": 16,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 60,
+      "days_on_lot": 61,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB4RA026101"
     },
     {
@@ -957,7 +928,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB8RA026201",
       "status": "active",
       "first_seen": "2026-10-14T06:21:04.512996+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 96,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -986,7 +957,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB2PB177513",
       "status": "active",
       "first_seen": "2026-11-24T00:09:13.050336+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 56,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1015,7 +986,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB3SA114367",
       "status": "active",
       "first_seen": "2026-12-12T02:25:04.447575+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 21,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1044,7 +1015,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB3RA026297",
       "status": "active",
       "first_seen": "2026-11-29T11:02:01.939200+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 66,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1053,7 +1024,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 13,
+      "days_on_lot": 14,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB3RA026297"
     },
     {
@@ -1073,7 +1044,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB8PB099562",
       "status": "active",
       "first_seen": "2026-11-24T10:11:21.704143+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 16,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1082,7 +1053,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 18,
+      "days_on_lot": 19,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB8PB099562"
     },
     {
@@ -1102,7 +1073,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB6SA161036",
       "status": "active",
       "first_seen": "2026-11-28T04:59:30.317519+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 31,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1131,8 +1102,8 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB1PB167927",
       "status": "active",
       "first_seen": "2026-11-29T02:39:53.512278+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
-      "fair_price_pct": 37,
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
+      "fair_price_pct": 32,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
       "dealer_site_url": "http://www.palm-beach.mercedesdealer.com",
@@ -1160,7 +1131,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA136771",
       "status": "active",
       "first_seen": "2026-12-02T11:03:05.037685+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 40,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1169,7 +1140,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 10,
+      "days_on_lot": 11,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FBXSA136771"
     },
     {
@@ -1189,7 +1160,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB7RA026187",
       "status": "active",
       "first_seen": "2026-12-03T13:17:21.805208+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 90,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1198,7 +1169,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 9,
+      "days_on_lot": 10,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB7RA026187"
     },
     {
@@ -1218,7 +1189,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB2MA974927",
       "status": "active",
       "first_seen": "2026-12-10T17:58:17.806719+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 11,
       "fair_price_tier": "loose",
       "dealer_site_price": null,
@@ -1227,7 +1198,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 2,
+      "days_on_lot": 3,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB2MA974927"
     },
     {
@@ -1247,7 +1218,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB7PB176132",
       "status": "active",
       "first_seen": "2026-12-06T03:52:26.459091+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 79,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1276,7 +1247,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB0SA168886",
       "status": "active",
       "first_seen": "2026-11-26T04:57:09.240265+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 38,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1305,7 +1276,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB9PB123187",
       "status": "active",
       "first_seen": "2026-11-25T13:37:46.670165+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 45,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1314,7 +1285,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 17,
+      "days_on_lot": 18,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB9PB123187"
     },
     {
@@ -1334,7 +1305,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA129357",
       "status": "active",
       "first_seen": "2026-11-27T15:27:13.283742+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 30,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1343,7 +1314,7 @@
       "tier1_count": 0,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 15,
+      "days_on_lot": 16,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB9SA129357"
     },
     {
@@ -1363,7 +1334,7 @@
       "listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KZH6AB4PB170787",
       "status": "active",
       "first_seen": "2026-11-28T04:59:30.317519+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 17,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1392,7 +1363,7 @@
       "listing_url": null,
       "status": "active",
       "first_seen": "2026-04-26T15:50:37.492543+00:00",
-      "last_seen": "2026-12-13T06:59:06.471236+00:00",
+      "last_seen": "2026-12-13T22:45:40.550341+00:00",
       "fair_price_pct": 81,
       "fair_price_tier": "strict",
       "dealer_site_price": null,
@@ -1401,7 +1372,7 @@
       "tier1_count": 22,
       "is_watchlist_match": false,
       "watchlist_labels": [],
-      "days_on_lot": 230,
+      "days_on_lot": 231,
       "mbusa_listing_url": "https://www.mbusa.com/en/cpo/inventory/details/W1KLH6FB4SA129881"
     }
   ]
