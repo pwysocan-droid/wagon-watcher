@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-14** · 05:00 PT snapshot
+**2026-12-15** · 05:00 PT snapshot
 
-`Generated: 2026-12-14T03:29:54Z`
+`Generated: 2026-12-15T09:45:13Z`
 
 ---
 
 ## § Population
 
-**Population:** 47 active (-2 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 46 active (-1 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
@@ -26,7 +26,7 @@ _No price moves vs. start of today (UTC)._
 - W1KZH6AB4PB178727 — Knauz Continental Aut…, IL — $56,517 (down from $57,990 floor)
 - W1KLH6FB1RA026122 — R B M of Atlanta, Inc., GA — $76,346 (down from $76,849 floor)
 
-_… and 18 more at floor._
+_… and 17 more at floor._
 
 ---
 
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-14T03:29:54Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-15T09:45:13Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
