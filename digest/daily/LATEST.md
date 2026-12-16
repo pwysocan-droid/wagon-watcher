@@ -1,14 +1,14 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-15** · 05:00 PT snapshot
+**2026-12-16** · 05:00 PT snapshot
 
-`Generated: 2026-12-15T09:45:13Z`
+`Generated: 2026-12-16T05:42:33Z`
 
 ---
 
 ## § Population
 
-**Population:** 46 active (-1 net since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 48 active (+2 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-15T09:45:13Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-16T05:42:33Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
