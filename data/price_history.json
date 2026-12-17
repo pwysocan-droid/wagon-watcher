@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:36:20.125801+00:00",
+  "generated_at": "2026-12-17T02:51:42.461794+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -745,7 +745,7 @@
         "all_time_high": 57998,
         "total_drop_pct": -2.77,
         "n_observations": 15,
-        "days_observed": 64
+        "days_observed": 65
       }
     },
     "W1KLH6FB4RA026101": {
@@ -1666,7 +1666,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1694,7 +1694,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.11,
         "n_observations": 2,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KLH6FB6SA156998": {
@@ -1717,7 +1717,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KLH6FB0SA140179": {
@@ -1745,7 +1745,7 @@
         "all_time_high": 74338,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KZH6AB2MA971042": {
@@ -1768,7 +1768,7 @@
         "all_time_high": 45998,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KZH6AB3PB173020": {
@@ -2030,7 +2030,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 17
+        "days_observed": 18
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2489,7 +2489,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2517,7 +2517,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.2,
         "n_observations": 2,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KZH6AB3PB169937": {
