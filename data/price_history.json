@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:05:16.130629+00:00",
+  "generated_at": "2026-12-17T20:31:11.207337+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -264,7 +264,7 @@
         "all_time_high": 60952,
         "total_drop_pct": -2.23,
         "n_observations": 3,
-        "days_observed": 83
+        "days_observed": 84
       }
     },
     "W1KZH6AB4NB056172": {
@@ -773,7 +773,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 64
+        "days_observed": 65
       }
     },
     "W1KLH6FB8RA026201": {
@@ -875,7 +875,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Coral Gables",
       "first_seen_at": "2026-10-21T14:51:44.908745+00:00",
-      "current_price": 73500,
+      "current_price": 73899,
       "current_mileage": 15901,
       "status": "active",
       "observations": [
@@ -918,13 +918,18 @@
           "observed_at": "2026-12-11T09:08:08.383843+00:00",
           "price": 73500,
           "mileage": 15901
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 73899,
+          "mileage": 15901
         }
       ],
       "stats": {
         "all_time_low": 73500,
         "all_time_high": 76950,
-        "total_drop_pct": -4.48,
-        "n_observations": 8,
+        "total_drop_pct": -3.96,
+        "n_observations": 9,
         "days_observed": 57
       }
     },
@@ -981,7 +986,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Chantilly",
       "first_seen_at": "2026-10-24T18:43:05.622848+00:00",
-      "current_price": 75995,
+      "current_price": 75495,
       "current_mileage": 5275,
       "status": "active",
       "observations": [
@@ -1059,14 +1064,19 @@
           "observed_at": "2026-12-16T14:55:02.271144+00:00",
           "price": 75995,
           "mileage": 5275
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 75495,
+          "mileage": 5275
         }
       ],
       "stats": {
         "all_time_low": 74890,
         "all_time_high": 80495,
-        "total_drop_pct": 1.48,
-        "n_observations": 15,
-        "days_observed": 53
+        "total_drop_pct": 0.81,
+        "n_observations": 16,
+        "days_observed": 54
       }
     },
     "W1KZH6AB4MA953013": {
@@ -1127,7 +1137,7 @@
         "all_time_high": 54990,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 49
+        "days_observed": 50
       }
     },
     "W1KLH6FB5SA136418": {
@@ -1160,7 +1170,7 @@
         "all_time_high": 69885,
         "total_drop_pct": -0.33,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB3PB125128": {
@@ -1193,7 +1203,7 @@
         "all_time_high": 52798,
         "total_drop_pct": -0.45,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6ABXPB167117": {
@@ -1201,7 +1211,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Pleasanton",
       "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 53984,
+      "current_price": 53485,
       "current_mileage": 41642,
       "status": "active",
       "observations": [
@@ -1224,14 +1234,19 @@
           "observed_at": "2026-12-11T09:08:08.383843+00:00",
           "price": 53984,
           "mileage": 41642
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 53485,
+          "mileage": 41642
         }
       ],
       "stats": {
-        "all_time_low": 53984,
+        "all_time_low": 53485,
         "all_time_high": 55881,
-        "total_drop_pct": -3.39,
-        "n_observations": 4,
-        "days_observed": 26
+        "total_drop_pct": -4.29,
+        "n_observations": 5,
+        "days_observed": 27
       }
     },
     "W1KLH6FB3SA083959": {
@@ -1254,7 +1269,7 @@
         "all_time_high": 62951,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB4NB035791": {
@@ -1282,7 +1297,7 @@
         "all_time_high": 53915,
         "total_drop_pct": -0.26,
         "n_observations": 2,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB8NB081690": {
@@ -1310,7 +1325,7 @@
         "all_time_high": 53144,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB4RA004485": {
@@ -1353,7 +1368,7 @@
         "all_time_high": 77998,
         "total_drop_pct": -2.56,
         "n_observations": 5,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB7PB172971": {
@@ -1381,7 +1396,7 @@
         "all_time_high": 59967,
         "total_drop_pct": -5.26,
         "n_observations": 2,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB5SA127766": {
@@ -1404,7 +1419,7 @@
         "all_time_high": 73990,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB5SA129436": {
@@ -1427,7 +1442,7 @@
         "all_time_high": 66974,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB2RA026193": {
@@ -1455,7 +1470,7 @@
         "all_time_high": 81498,
         "total_drop_pct": -1.35,
         "n_observations": 2,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB1MA956645": {
@@ -1478,7 +1493,7 @@
         "all_time_high": 48680,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB5PB170393": {
@@ -1511,7 +1526,7 @@
         "all_time_high": 55000,
         "total_drop_pct": 0.03,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB5SA107386": {
@@ -1544,7 +1559,7 @@
         "all_time_high": 73989,
         "total_drop_pct": -2.92,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB9MA960409": {
@@ -1567,7 +1582,7 @@
         "all_time_high": 45988,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FBXSA113569": {
@@ -1575,8 +1590,8 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Northlake",
       "first_seen_at": "2026-11-22T22:25:42.954655+00:00",
-      "current_price": 68995,
-      "current_mileage": 22735,
+      "current_price": 64919,
+      "current_mileage": 24486,
       "status": "active",
       "observations": [
         {
@@ -1603,13 +1618,18 @@
           "observed_at": "2026-12-16T14:55:02.271144+00:00",
           "price": 68995,
           "mileage": 22735
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 64919,
+          "mileage": 24486
         }
       ],
       "stats": {
-        "all_time_low": 68995,
+        "all_time_low": 64919,
         "all_time_high": 70990,
-        "total_drop_pct": -2.81,
-        "n_observations": 5,
+        "total_drop_pct": -8.55,
+        "n_observations": 6,
         "days_observed": 24
       }
     },
@@ -2066,7 +2086,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Owings Mills",
       "first_seen_at": "2026-11-29T11:02:01.939200+00:00",
-      "current_price": 75500,
+      "current_price": 74990,
       "current_mileage": 4088,
       "status": "active",
       "observations": [
@@ -2079,13 +2099,18 @@
           "observed_at": "2026-12-09T11:48:19.239706+00:00",
           "price": 75500,
           "mileage": 4088
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 74990,
+          "mileage": 4088
         }
       ],
       "stats": {
         "all_time_low": 74990,
         "all_time_high": 75500,
-        "total_drop_pct": 0.68,
-        "n_observations": 2,
+        "total_drop_pct": 0.0,
+        "n_observations": 3,
         "days_observed": 18
       }
     },
@@ -2336,7 +2361,7 @@
         "all_time_high": 54240,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KZH6ABXNB081562": {
@@ -2344,7 +2369,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Foothill Ranch",
       "first_seen_at": "2026-12-05T16:36:42.458335+00:00",
-      "current_price": 44531,
+      "current_price": 44381,
       "current_mileage": 49477,
       "status": "active",
       "observations": [
@@ -2357,14 +2382,19 @@
           "observed_at": "2026-12-11T09:08:08.383843+00:00",
           "price": 44531,
           "mileage": 49477
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 44381,
+          "mileage": 49477
         }
       ],
       "stats": {
-        "all_time_low": 44531,
+        "all_time_low": 44381,
         "all_time_high": 44851,
-        "total_drop_pct": -0.71,
-        "n_observations": 2,
-        "days_observed": 11
+        "total_drop_pct": -1.05,
+        "n_observations": 3,
+        "days_observed": 12
       }
     },
     "W1KZH6AB3PB157092": {
@@ -2397,7 +2427,7 @@
         "all_time_high": 59898,
         "total_drop_pct": -0.01,
         "n_observations": 3,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KZH6AB7PB176132": {
@@ -2443,7 +2473,7 @@
         "all_time_high": 69789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KZH6AB2MA974927": {
@@ -2466,7 +2496,7 @@
         "all_time_high": 44994,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KZH6AB7PB149271": {
@@ -2526,20 +2556,25 @@
       "dealer": "Mercedes-Benz of Laguna Niguel",
       "first_seen_at": "2026-12-16T03:40:19.841661+00:00",
       "current_price": 61854,
-      "current_mileage": 17364,
+      "current_mileage": 17450,
       "status": "active",
       "observations": [
         {
           "observed_at": "2026-12-16T03:40:19.841661+00:00",
           "price": 61854,
           "mileage": 17364
+        },
+        {
+          "observed_at": "2026-12-17T20:31:01.745814+00:00",
+          "price": 61854,
+          "mileage": 17450
         }
       ],
       "stats": {
         "all_time_low": 61854,
         "all_time_high": 61854,
         "total_drop_pct": 0.0,
-        "n_observations": 1,
+        "n_observations": 2,
         "days_observed": 1
       }
     },
