@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:04:31.058092+00:00",
+  "generated_at": "2026-12-19T00:23:09.489453+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -312,7 +312,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 83
+        "days_observed": 84
       }
     },
     "WDDZH6JB3LA707763": {
@@ -745,7 +745,7 @@
         "all_time_high": 57998,
         "total_drop_pct": -2.77,
         "n_observations": 15,
-        "days_observed": 66
+        "days_observed": 67
       }
     },
     "W1KLH6FB4RA026101": {
@@ -1635,7 +1635,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -8.55,
         "n_observations": 6,
-        "days_observed": 25
+        "days_observed": 26
       }
     },
     "W1KZH6AB9PB179128": {
@@ -1691,7 +1691,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1719,7 +1719,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.11,
         "n_observations": 2,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KLH6FB6SA156998": {
@@ -1742,7 +1742,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KLH6FB0SA140179": {
@@ -1770,7 +1770,7 @@
         "all_time_high": 74338,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6AB2MA971042": {
@@ -1793,7 +1793,7 @@
         "all_time_high": 45998,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6AB3PB173020": {
@@ -2580,7 +2580,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Laguna Niguel",
       "first_seen_at": "2026-12-16T03:40:19.841661+00:00",
-      "current_price": 61854,
+      "current_price": 60874,
       "current_mileage": 17450,
       "status": "active",
       "observations": [
@@ -2593,13 +2593,18 @@
           "observed_at": "2026-12-17T20:31:01.745814+00:00",
           "price": 61854,
           "mileage": 17450
+        },
+        {
+          "observed_at": "2026-12-19T00:23:01.790297+00:00",
+          "price": 60874,
+          "mileage": 17450
         }
       ],
       "stats": {
-        "all_time_low": 61854,
+        "all_time_low": 60874,
         "all_time_high": 61854,
-        "total_drop_pct": 0.0,
-        "n_observations": 2,
+        "total_drop_pct": -1.58,
+        "n_observations": 3,
         "days_observed": 2
       }
     },
