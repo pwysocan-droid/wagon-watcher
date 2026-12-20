@@ -1,8 +1,8 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-19** · 05:00 PT snapshot
+**2026-12-20** · 05:00 PT snapshot
 
-`Generated: 2026-12-19T16:42:54Z`
+`Generated: 2026-12-20T17:00:06Z`
 
 ---
 
@@ -14,8 +14,7 @@
 
 ## § Movers
 
-- W1KLH6FB6SA128201 — MB Seattle, WA — $68,459 (-$4,316 / -5.93%)
-- W1KZH6AB3PB169937 — MB Laguna Niguel, CA — $60,874 (-$980 / -1.58%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -67,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-19T16:42:54Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-20T17:00:06Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
