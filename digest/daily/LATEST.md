@@ -1,8 +1,8 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-20** · 05:00 PT snapshot
+**2026-12-21** · 05:00 PT snapshot
 
-`Generated: 2026-12-20T17:00:06Z`
+`Generated: 2026-12-21T20:54:44Z`
 
 ---
 
@@ -66,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-20T17:00:06Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-21T20:54:44Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
