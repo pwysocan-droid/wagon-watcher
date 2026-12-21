@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:46:04.461217+00:00",
+  "generated_at": "2026-12-21T06:27:17.747138+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -801,7 +801,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 67
+        "days_observed": 68
       }
     },
     "W1KZH6ABXPB101554": {
@@ -1930,7 +1930,7 @@
         "all_time_high": 74609,
         "total_drop_pct": -2.81,
         "n_observations": 4,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KLH6FB6SA128201": {
@@ -2024,7 +2024,7 @@
         "all_time_high": 72995,
         "total_drop_pct": -1.36,
         "n_observations": 3,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KZH6AB4PB170787": {
@@ -2052,7 +2052,7 @@
         "all_time_high": 50895,
         "total_drop_pct": -1.96,
         "n_observations": 2,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KZH6AB1PB167927": {
@@ -2075,7 +2075,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 21
+        "days_observed": 22
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2495,7 +2495,7 @@
         "all_time_high": 57400,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 14
+        "days_observed": 15
       }
     },
     "W1KLH6FBXSA135278": {
@@ -2564,7 +2564,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2592,7 +2592,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.2,
         "n_observations": 2,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KZH6AB3PB169937": {
@@ -2625,7 +2625,7 @@
         "all_time_high": 61854,
         "total_drop_pct": -1.58,
         "n_observations": 3,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KLH6FB7SA113545": {
@@ -2648,7 +2648,7 @@
         "all_time_high": 75790,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     }
   }
