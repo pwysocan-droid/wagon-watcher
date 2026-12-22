@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:24:01.351079+00:00",
+  "generated_at": "2026-12-22T18:06:05.604513+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FBXSA157314": {
@@ -42,7 +42,7 @@
         "all_time_high": 73488,
         "total_drop_pct": 0.0,
         "n_observations": 5,
-        "days_observed": 239
+        "days_observed": 240
       }
     },
     "W1KLH6FB4SA129881": {
@@ -70,7 +70,7 @@
         "all_time_high": 80345,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 239
+        "days_observed": 240
       }
     },
     "W1KZH6AB0PB118184": {
@@ -188,7 +188,7 @@
         "all_time_high": 50987,
         "total_drop_pct": -12.07,
         "n_observations": 20,
-        "days_observed": 191
+        "days_observed": 192
       }
     },
     "W1KLH6FB9SA151505": {
@@ -264,7 +264,7 @@
         "all_time_high": 60952,
         "total_drop_pct": -2.23,
         "n_observations": 3,
-        "days_observed": 88
+        "days_observed": 89
       }
     },
     "W1KZH6AB4NB056172": {
@@ -355,7 +355,7 @@
         "all_time_high": 43690,
         "total_drop_pct": -0.69,
         "n_observations": 5,
-        "days_observed": 76
+        "days_observed": 77
       }
     },
     "W1KLH6FB3RA026199": {
@@ -453,7 +453,7 @@
         "all_time_high": 82121,
         "total_drop_pct": -6.09,
         "n_observations": 16,
-        "days_observed": 73
+        "days_observed": 74
       }
     },
     "W1KZH6AB4PB178727": {
@@ -536,7 +536,7 @@
         "all_time_high": 57990,
         "total_drop_pct": -2.54,
         "n_observations": 13,
-        "days_observed": 70
+        "days_observed": 71
       }
     },
     "W1KLH6FB1RA026122": {
@@ -564,7 +564,7 @@
         "all_time_high": 76849,
         "total_drop_pct": -0.65,
         "n_observations": 2,
-        "days_observed": 70
+        "days_observed": 71
       }
     },
     "W1KZH6ABXPB183379": {
@@ -652,7 +652,7 @@
         "all_time_high": 55477,
         "total_drop_pct": -4.48,
         "n_observations": 14,
-        "days_observed": 70
+        "days_observed": 71
       }
     },
     "W1KZH6AB8PB110575": {
@@ -773,7 +773,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 69
+        "days_observed": 70
       }
     },
     "W1KLH6FB8RA026201": {
@@ -867,7 +867,7 @@
         "all_time_high": 75900,
         "total_drop_pct": -2.64,
         "n_observations": 3,
-        "days_observed": 61
+        "days_observed": 62
       }
     },
     "W1KLH6FB6RA026262": {
@@ -935,7 +935,7 @@
         "all_time_high": 76950,
         "total_drop_pct": -4.48,
         "n_observations": 10,
-        "days_observed": 61
+        "days_observed": 62
       }
     },
     "W1KLH6FB4RA056120": {
@@ -983,7 +983,7 @@
         "all_time_high": 78095,
         "total_drop_pct": -1.54,
         "n_observations": 6,
-        "days_observed": 61
+        "days_observed": 62
       }
     },
     "W1KLH6FB3TA197445": {
@@ -1129,30 +1129,7 @@
         "all_time_high": 39995,
         "total_drop_pct": -0.5,
         "n_observations": 4,
-        "days_observed": 56
-      }
-    },
-    "W1KZH6AB9NB031459": {
-      "year": 2022,
-      "trim": "E450S4",
-      "dealer": "Hendrick Motors of Charlotte",
-      "first_seen_at": "2026-10-28T16:54:43.421813+00:00",
-      "current_price": 54990,
-      "current_mileage": 31022,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-10-28T22:22:23.687126+00:00",
-          "price": 54990,
-          "mileage": 31022
-        }
-      ],
-      "stats": {
-        "all_time_low": 54990,
-        "all_time_high": 54990,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 54
+        "days_observed": 57
       }
     },
     "W1KLH6FB5SA136418": {
@@ -1195,7 +1172,7 @@
       "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
       "current_price": 52558,
       "current_mileage": 49641,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-11-20T18:29:17.756973+00:00",
@@ -1610,8 +1587,8 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Northlake",
       "first_seen_at": "2026-11-22T22:25:42.954655+00:00",
-      "current_price": 68995,
-      "current_mileage": 22735,
+      "current_price": 64919,
+      "current_mileage": 24486,
       "status": "active",
       "observations": [
         {
@@ -1648,13 +1625,18 @@
           "observed_at": "2026-12-22T03:50:50.611778+00:00",
           "price": 68995,
           "mileage": 22735
+        },
+        {
+          "observed_at": "2026-12-22T18:05:57.577561+00:00",
+          "price": 64919,
+          "mileage": 24486
         }
       ],
       "stats": {
         "all_time_low": 64919,
         "all_time_high": 70990,
-        "total_drop_pct": -2.81,
-        "n_observations": 7,
+        "total_drop_pct": -8.55,
+        "n_observations": 8,
         "days_observed": 29
       }
     },
@@ -1683,7 +1665,7 @@
         "all_time_high": 56790,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KZH6AB1PB138234": {
@@ -1693,7 +1675,7 @@
       "first_seen_at": "2026-11-24T00:09:13.050336+00:00",
       "current_price": 55880,
       "current_mileage": 34338,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-11-24T00:09:13.050336+00:00",
@@ -1826,7 +1808,7 @@
       "trim": "E450S4",
       "dealer": "Betten Imports, Inc.",
       "first_seen_at": "2026-11-24T10:11:21.704143+00:00",
-      "current_price": 57995,
+      "current_price": 56995,
       "current_mileage": 35715,
       "status": "active",
       "observations": [
@@ -1844,13 +1826,18 @@
           "observed_at": "2026-12-22T03:50:50.611778+00:00",
           "price": 57995,
           "mileage": 35715
+        },
+        {
+          "observed_at": "2026-12-22T18:05:57.577561+00:00",
+          "price": 56995,
+          "mileage": 35715
         }
       ],
       "stats": {
         "all_time_low": 56995,
         "all_time_high": 57995,
-        "total_drop_pct": 0.0,
-        "n_observations": 3,
+        "total_drop_pct": -1.72,
+        "n_observations": 4,
         "days_observed": 28
       }
     },
@@ -1912,7 +1899,7 @@
         "all_time_high": 57991,
         "total_drop_pct": -1.71,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KLH6FB0SA168886": {
@@ -1993,7 +1980,7 @@
         "all_time_high": 74083,
         "total_drop_pct": -1.77,
         "n_observations": 5,
-        "days_observed": 25
+        "days_observed": 26
       }
     },
     "W1KLH6FB9SA129357": {
@@ -2016,7 +2003,7 @@
         "all_time_high": 71991,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KLH6FB6SA161036": {
@@ -2296,7 +2283,7 @@
         "all_time_high": 78147,
         "total_drop_pct": -1.08,
         "n_observations": 2,
-        "days_observed": 18
+        "days_observed": 19
       }
     },
     "W1KLH6FB7RA026187": {
@@ -2324,7 +2311,7 @@
         "all_time_high": 81981,
         "total_drop_pct": -0.61,
         "n_observations": 2,
-        "days_observed": 18
+        "days_observed": 19
       }
     },
     "W1KLH6FB5SA095059": {
@@ -2426,7 +2413,7 @@
         "all_time_high": 54240,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 17
+        "days_observed": 18
       }
     },
     "W1KZH6ABXNB081562": {
@@ -2436,7 +2423,7 @@
       "first_seen_at": "2026-12-05T16:36:42.458335+00:00",
       "current_price": 44531,
       "current_mileage": 49477,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-12-05T16:36:42.458335+00:00",
@@ -2464,7 +2451,7 @@
         "all_time_high": 44851,
         "total_drop_pct": -0.71,
         "n_observations": 4,
-        "days_observed": 16
+        "days_observed": 17
       }
     },
     "W1KZH6AB3PB157092": {
@@ -2472,7 +2459,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Birmingham",
       "first_seen_at": "2026-12-05T16:36:42.458335+00:00",
-      "current_price": 59890,
+      "current_price": 58998,
       "current_mileage": 17267,
       "status": "active",
       "observations": [
@@ -2500,14 +2487,19 @@
           "observed_at": "2026-12-22T03:50:50.611778+00:00",
           "price": 59890,
           "mileage": 17267
+        },
+        {
+          "observed_at": "2026-12-22T18:05:57.577561+00:00",
+          "price": 58998,
+          "mileage": 17267
         }
       ],
       "stats": {
         "all_time_low": 58998,
         "all_time_high": 59898,
-        "total_drop_pct": -0.01,
-        "n_observations": 5,
-        "days_observed": 16
+        "total_drop_pct": -1.5,
+        "n_observations": 6,
+        "days_observed": 17
       }
     },
     "W1KZH6AB7PB176132": {
@@ -2553,7 +2545,7 @@
         "all_time_high": 69789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KZH6AB2MA974927": {
@@ -2576,7 +2568,7 @@
         "all_time_high": 44994,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KZH6AB7PB149271": {
@@ -2586,7 +2578,7 @@
       "first_seen_at": "2026-12-12T02:25:04.447575+00:00",
       "current_price": 62894,
       "current_mileage": 11651,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-12-12T02:25:04.447575+00:00",
