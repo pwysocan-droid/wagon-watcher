@@ -1,20 +1,23 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-21** · 05:00 PT snapshot
+**2026-12-22** · 05:00 PT snapshot
 
-`Generated: 2026-12-21T20:54:44Z`
+`Generated: 2026-12-22T18:55:58Z`
 
 ---
 
 ## § Population
 
-**Population:** 47 active (no change since yesterday) · 2 watchlist matches · 2 actionable
+**Population:** 42 active (-5 net since yesterday) · 2 watchlist matches · 2 actionable
 
 ---
 
 ## § Movers
 
-_No price moves vs. start of today (UTC)._
+- W1KLH6FB6SA128201 — MB Seattle, WA — $72,775 (+$4,316 / +6.30%)
+- W1KLH6FB3TA197445 — MB Chantilly, VA — $75,495 (-$1,500 / -1.95%)
+- W1KLH6FB3SA114367 — MB Tampa, FL — $68,580 (-$529 / -0.77%)
+- W1KLH6FB6RA026262 — MB Coral Gables, FL — $73,500 (-$399 / -0.54%)
 
 ---
 
@@ -26,7 +29,7 @@ _No price moves vs. start of today (UTC)._
 - W1KZH6AB4PB178727 — Knauz Continental Aut…, IL — $56,517 (down from $57,990 floor)
 - W1KLH6FB1RA026122 — R B M of Atlanta, Inc., GA — $76,346 (down from $76,849 floor)
 
-_… and 26 more at floor._
+_… and 22 more at floor._
 
 ---
 
@@ -47,8 +50,9 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
-- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 4s
-- `…128201` · MB Seattle, WA · $68,459 · 5,134 mi · fails: price > $68,000 · pct 10s
+- `…095059` · MB Boerne, TX · $65,222 · 27,732 mi · fails: miles > 15,000 · pct 6s
+- `…114367` · MB Tampa, FL · $68,580 · 12,749 mi · fails: price > $68,000 · pct 13s
+- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 15s
 
 ---
 
@@ -66,7 +70,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-21T20:54:44Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-22T18:55:58Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
