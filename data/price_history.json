@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:37:31.371698+00:00",
+  "generated_at": "2026-12-23T22:14:50.125497+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -274,7 +274,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 88
+        "days_observed": 89
       }
     },
     "WDDZH6JB3LA707763": {
@@ -456,7 +456,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -1.42,
         "n_observations": 2,
-        "days_observed": 70
+        "days_observed": 71
       }
     },
     "W1KLH6FB8RA026201": {
@@ -517,7 +517,7 @@
         "all_time_high": 56990,
         "total_drop_pct": -6.32,
         "n_observations": 3,
-        "days_observed": 69
+        "days_observed": 70
       }
     },
     "W1KLH6FB5RA026219": {
@@ -784,7 +784,7 @@
         "all_time_high": 80495,
         "total_drop_pct": 2.81,
         "n_observations": 19,
-        "days_observed": 59
+        "days_observed": 60
       }
     },
     "W1KZH6AB4MA953013": {
@@ -855,7 +855,7 @@
         "all_time_high": 69885,
         "total_drop_pct": -0.33,
         "n_observations": 3,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB3PB125128": {
@@ -888,7 +888,7 @@
         "all_time_high": 52798,
         "total_drop_pct": -0.45,
         "n_observations": 3,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6ABXPB167117": {
@@ -936,7 +936,7 @@
         "all_time_high": 55881,
         "total_drop_pct": -5.18,
         "n_observations": 6,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB4NB035791": {
@@ -964,7 +964,7 @@
         "all_time_high": 53915,
         "total_drop_pct": -0.26,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB8NB081690": {
@@ -992,7 +992,7 @@
         "all_time_high": 53144,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB4RA004485": {
@@ -1040,7 +1040,7 @@
         "all_time_high": 77998,
         "total_drop_pct": -5.13,
         "n_observations": 6,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB7PB172971": {
@@ -1068,7 +1068,7 @@
         "all_time_high": 59967,
         "total_drop_pct": -5.26,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB5SA127766": {
@@ -1091,7 +1091,7 @@
         "all_time_high": 73990,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB5SA129436": {
@@ -1114,7 +1114,7 @@
         "all_time_high": 66974,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB2RA026193": {
@@ -1142,7 +1142,7 @@
         "all_time_high": 81498,
         "total_drop_pct": -1.35,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB1MA956645": {
@@ -1165,7 +1165,7 @@
         "all_time_high": 48680,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB5PB170393": {
@@ -1198,7 +1198,7 @@
         "all_time_high": 55000,
         "total_drop_pct": 0.03,
         "n_observations": 3,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB5SA107386": {
@@ -1231,7 +1231,7 @@
         "all_time_high": 73989,
         "total_drop_pct": -2.92,
         "n_observations": 3,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FBXSA113569": {
@@ -1355,7 +1355,7 @@
       "first_seen_at": "2026-11-24T00:09:13.050336+00:00",
       "current_price": 56083,
       "current_mileage": 35564,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-11-24T00:09:13.050336+00:00",
@@ -1528,7 +1528,7 @@
       "first_seen_at": "2026-11-25T13:37:46.670165+00:00",
       "current_price": 57001,
       "current_mileage": 26963,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-11-25T13:37:46.670165+00:00",
@@ -1642,7 +1642,7 @@
       "first_seen_at": "2026-11-27T15:27:13.283742+00:00",
       "current_price": 71991,
       "current_mileage": 10022,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-11-27T15:27:13.283742+00:00",
@@ -2202,7 +2202,7 @@
         "all_time_high": 69789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KZH6AB2MA974927": {
@@ -2225,7 +2225,7 @@
         "all_time_high": 44994,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KZH6AB7PB149271": {
@@ -2338,6 +2338,52 @@
         "total_drop_pct": 0.0,
         "n_observations": 1,
         "days_observed": 7
+      }
+    },
+    "W1KLH6FB8SA137451": {
+      "year": 2025,
+      "trim": "E450S4",
+      "dealer": "Loeber Motors",
+      "first_seen_at": "2026-12-23T22:14:40.304956+00:00",
+      "current_price": 75900,
+      "current_mileage": 4251,
+      "status": "active",
+      "observations": [
+        {
+          "observed_at": "2026-12-23T22:14:40.304956+00:00",
+          "price": 75900,
+          "mileage": 4251
+        }
+      ],
+      "stats": {
+        "all_time_low": 75900,
+        "all_time_high": 75900,
+        "total_drop_pct": 0.0,
+        "n_observations": 1,
+        "days_observed": 0
+      }
+    },
+    "W1KZH6AB4PB117085": {
+      "year": 2023,
+      "trim": "E450S4",
+      "dealer": "Mercedes-Benz of Morristown",
+      "first_seen_at": "2026-12-23T22:14:40.304956+00:00",
+      "current_price": 72400,
+      "current_mileage": 12695,
+      "status": "active",
+      "observations": [
+        {
+          "observed_at": "2026-12-23T22:14:40.304956+00:00",
+          "price": 72400,
+          "mileage": 12695
+        }
+      ],
+      "stats": {
+        "all_time_low": 72400,
+        "all_time_high": 72400,
+        "total_drop_pct": 0.0,
+        "n_observations": 1,
+        "days_observed": 0
       }
     }
   }
