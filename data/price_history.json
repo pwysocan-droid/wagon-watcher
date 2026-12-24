@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:14:40.521341+00:00",
+  "generated_at": "2026-12-24T22:05:08.429448+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -155,7 +155,7 @@
       "first_seen_at": "2026-09-05T11:18:53.724744+00:00",
       "current_price": 73550,
       "current_mileage": 20619,
-      "status": "gone",
+      "status": "reappeared",
       "observations": [
         {
           "observed_at": "2026-09-05T11:18:53.724744+00:00",
@@ -231,7 +231,7 @@
         "all_time_high": 60952,
         "total_drop_pct": -2.23,
         "n_observations": 4,
-        "days_observed": 90
+        "days_observed": 91
       }
     },
     "W1KZH6AB4NB056172": {
@@ -279,7 +279,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 89
+        "days_observed": 90
       }
     },
     "WDDZH6JB3LA707763": {
@@ -466,7 +466,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 71
+        "days_observed": 72
       }
     },
     "W1KLH6FB8RA026201": {
@@ -532,7 +532,7 @@
         "all_time_high": 56990,
         "total_drop_pct": -6.32,
         "n_observations": 3,
-        "days_observed": 70
+        "days_observed": 71
       }
     },
     "W1KLH6FB5RA026219": {
@@ -799,7 +799,7 @@
         "all_time_high": 80495,
         "total_drop_pct": 2.81,
         "n_observations": 19,
-        "days_observed": 60
+        "days_observed": 61
       }
     },
     "W1KZH6AB4MA953013": {
@@ -870,7 +870,7 @@
         "all_time_high": 69885,
         "total_drop_pct": -0.33,
         "n_observations": 3,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB3PB125128": {
@@ -903,7 +903,7 @@
         "all_time_high": 52798,
         "total_drop_pct": -0.45,
         "n_observations": 3,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6ABXPB167117": {
@@ -951,7 +951,7 @@
         "all_time_high": 55881,
         "total_drop_pct": -5.18,
         "n_observations": 6,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB4NB035791": {
@@ -979,7 +979,7 @@
         "all_time_high": 53915,
         "total_drop_pct": -0.26,
         "n_observations": 2,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB8NB081690": {
@@ -1007,7 +1007,7 @@
         "all_time_high": 53144,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB4RA004485": {
@@ -1055,7 +1055,7 @@
         "all_time_high": 77998,
         "total_drop_pct": -5.13,
         "n_observations": 6,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB7PB172971": {
@@ -1083,7 +1083,7 @@
         "all_time_high": 59967,
         "total_drop_pct": -5.26,
         "n_observations": 2,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB5SA127766": {
@@ -1106,7 +1106,7 @@
         "all_time_high": 73990,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB5SA129436": {
@@ -1129,7 +1129,7 @@
         "all_time_high": 66974,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB2RA026193": {
@@ -1157,7 +1157,7 @@
         "all_time_high": 81498,
         "total_drop_pct": -1.35,
         "n_observations": 2,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB5PB170393": {
@@ -1190,7 +1190,7 @@
         "all_time_high": 55000,
         "total_drop_pct": 0.03,
         "n_observations": 3,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB5SA107386": {
@@ -1223,7 +1223,7 @@
         "all_time_high": 73989,
         "total_drop_pct": -2.92,
         "n_observations": 3,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FBXSA113569": {
@@ -2194,7 +2194,7 @@
         "all_time_high": 69789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 13
+        "days_observed": 14
       }
     },
     "W1KZH6AB2MA974927": {
@@ -2217,7 +2217,7 @@
         "all_time_high": 44994,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 13
+        "days_observed": 14
       }
     },
     "W1KZH6AB7PB149271": {
@@ -2408,7 +2408,7 @@
       "first_seen_at": "2026-12-24T17:14:33.671221+00:00",
       "current_price": 46118,
       "current_mileage": 53072,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-12-24T17:14:33.671221+00:00",
