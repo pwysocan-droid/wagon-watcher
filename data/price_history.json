@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:14:50.125497+00:00",
+  "generated_at": "2026-12-24T02:50:25.794984+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -1145,29 +1145,6 @@
         "days_observed": 33
       }
     },
-    "W1KZH6AB1MA956645": {
-      "year": 2021,
-      "trim": "E450S4",
-      "dealer": "Euro Motorcars, LLC",
-      "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 48680,
-      "current_mileage": 32569,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-11-21T15:38:35.880313+00:00",
-          "price": 48680,
-          "mileage": 32569
-        }
-      ],
-      "stats": {
-        "all_time_low": 48680,
-        "all_time_high": 48680,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 33
-      }
-    },
     "W1KZH6AB5PB170393": {
       "year": 2023,
       "trim": "E450S4",
@@ -1289,7 +1266,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -8.55,
         "n_observations": 8,
-        "days_observed": 30
+        "days_observed": 31
       }
     },
     "W1KZH6AB9PB179128": {
@@ -1345,7 +1322,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1378,7 +1355,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.89,
         "n_observations": 3,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KLH6FB6SA156998": {
@@ -1401,7 +1378,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KLH6FB0SA140179": {
@@ -1429,7 +1406,7 @@
         "all_time_high": 74338,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KZH6AB2MA971042": {
@@ -1452,7 +1429,7 @@
         "all_time_high": 45998,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KZH6AB3PB173020": {
@@ -1739,7 +1716,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2248,7 +2225,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2281,7 +2258,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KZH6AB3PB169937": {
