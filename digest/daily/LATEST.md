@@ -1,21 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-24** · 05:00 PT snapshot
+**2026-12-25** · 05:00 PT snapshot
 
-`Generated: 2026-12-24T18:27:57Z`
+`Generated: 2026-12-25T18:30:06Z`
 
 ---
 
 ## § Population
 
-**Population:** 32 active (-2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 33 active (-1 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FB4RA026101 — MB Union, NJ — $82,490 (-$1,300 / -1.55%)
-- W1KLH6FB8RA026201 — MB Union, NJ — $82,490 (-$1,300 / -1.55%)
+- W1KZH6AB4PB117085 — MB Morristown, NJ — $59,188 (-$13,212 / -18.25%)
 
 ---
 
@@ -27,7 +26,7 @@
 - W1KLH6FB4RA026101 — MB Union, NJ — $82,490 (down from $84,995 floor)
 - W1KLH6FB8RA026201 — MB Union, NJ — $82,490 (down from $84,995 floor)
 
-_… and 14 more at floor._
+_… and 15 more at floor._
 
 ---
 
@@ -47,9 +46,8 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
-- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 8s
-- `…114367` · MB Tampa, FL · $68,580 · 12,749 mi · fails: price > $68,000 · pct 12s
-- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 13s
+- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 9s
+- `…094302` · Loeber Motors, IL · $71,300 · 4,467 mi · fails: price > $68,000 · pct 15s
 
 ---
 
@@ -67,7 +65,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-24T18:27:57Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-25T18:30:06Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
