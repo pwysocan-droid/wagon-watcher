@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:28:47.500645+00:00",
+  "generated_at": "2026-12-25T09:32:48.321794+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -499,7 +499,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 71
+        "days_observed": 72
       }
     },
     "W1KZH6ABXPB101554": {
@@ -638,54 +638,6 @@
         "all_time_high": 76950,
         "total_drop_pct": -3.96,
         "n_observations": 11,
-        "days_observed": 64
-      }
-    },
-    "W1KLH6FB4RA056120": {
-      "year": 2024,
-      "trim": "E450S4",
-      "dealer": "Mercedes-Benz of Shrewsbury",
-      "first_seen_at": "2026-10-21T14:51:44.908745+00:00",
-      "current_price": 76895,
-      "current_mileage": 10047,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-10-21T14:51:44.908745+00:00",
-          "price": 78095,
-          "mileage": 10047
-        },
-        {
-          "observed_at": "2026-10-24T13:15:42.121857+00:00",
-          "price": 77905,
-          "mileage": 10047
-        },
-        {
-          "observed_at": "2026-10-27T12:30:40.266411+00:00",
-          "price": 77810,
-          "mileage": 10047
-        },
-        {
-          "observed_at": "2026-10-28T07:29:50.412654+00:00",
-          "price": 77545,
-          "mileage": 10047
-        },
-        {
-          "observed_at": "2026-11-21T15:38:35.880313+00:00",
-          "price": 77095,
-          "mileage": 10047
-        },
-        {
-          "observed_at": "2026-11-25T03:47:13.179266+00:00",
-          "price": 76895,
-          "mileage": 10047
-        }
-      ],
-      "stats": {
-        "all_time_low": 76895,
-        "all_time_high": 78095,
-        "total_drop_pct": -1.54,
-        "n_observations": 6,
         "days_observed": 64
       }
     },
@@ -1424,29 +1376,6 @@
         "days_observed": 31
       }
     },
-    "W1KZH6AB2MA971042": {
-      "year": 2021,
-      "trim": "E450S4",
-      "dealer": "Mercedes-Benz of Burlington",
-      "first_seen_at": "2026-11-24T00:09:13.050336+00:00",
-      "current_price": 45998,
-      "current_mileage": 58823,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-11-25T03:47:13.179266+00:00",
-          "price": 45998,
-          "mileage": 58823
-        }
-      ],
-      "stats": {
-        "all_time_low": 45998,
-        "all_time_high": 45998,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
-        "days_observed": 31
-      }
-    },
     "W1KZH6AB3PB173020": {
       "year": 2023,
       "trim": "E450S4",
@@ -1581,7 +1510,7 @@
         "all_time_high": 74609,
         "total_drop_pct": -2.81,
         "n_observations": 4,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FB6SA128201": {
@@ -1680,7 +1609,7 @@
         "all_time_high": 72995,
         "total_drop_pct": -1.36,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB4PB170787": {
@@ -1708,7 +1637,7 @@
         "all_time_high": 50895,
         "total_drop_pct": -1.96,
         "n_observations": 2,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB1PB167927": {
@@ -1731,7 +1660,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 25
+        "days_observed": 26
       }
     },
     "W1KLH6FB9SA162908": {
@@ -1983,7 +1912,7 @@
         "all_time_high": 65222,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 20
+        "days_observed": 21
       }
     },
     "W1KZH6AB8PB178892": {
@@ -2011,7 +1940,7 @@
         "all_time_high": 56961,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 20
+        "days_observed": 21
       }
     },
     "W1KZH6AB4PB099607": {
@@ -2020,7 +1949,7 @@
       "dealer": "R B M of Atlanta, Inc.",
       "first_seen_at": "2026-12-04T08:20:25.294801+00:00",
       "current_price": 59849,
-      "current_mileage": 30909,
+      "current_mileage": 30923,
       "status": "active",
       "observations": [
         {
@@ -2032,14 +1961,19 @@
           "observed_at": "2026-12-12T02:25:04.447575+00:00",
           "price": 59849,
           "mileage": 30909
+        },
+        {
+          "observed_at": "2026-12-25T09:32:44.407082+00:00",
+          "price": 59849,
+          "mileage": 30923
         }
       ],
       "stats": {
         "all_time_low": 59849,
         "all_time_high": 59849,
         "total_drop_pct": 0.0,
-        "n_observations": 2,
-        "days_observed": 20
+        "n_observations": 3,
+        "days_observed": 21
       }
     },
     "W1KZH6ABXPB168817": {
@@ -2171,7 +2105,7 @@
         "all_time_high": 57400,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 18
+        "days_observed": 19
       }
     },
     "W1KLH6FBXSA135278": {
@@ -2250,7 +2184,7 @@
       "first_seen_at": "2026-12-12T02:25:04.447575+00:00",
       "current_price": 68580,
       "current_mileage": 12749,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-12-12T02:25:04.447575+00:00",
@@ -2306,7 +2240,7 @@
         "all_time_high": 61854,
         "total_drop_pct": -1.58,
         "n_observations": 3,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KLH6FB7SA113545": {
@@ -2329,7 +2263,7 @@
         "all_time_high": 75790,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KLH6FB8SA137451": {
@@ -2338,20 +2272,25 @@
       "dealer": "Loeber Motors",
       "first_seen_at": "2026-12-23T22:14:40.304956+00:00",
       "current_price": 75900,
-      "current_mileage": 4251,
+      "current_mileage": 4252,
       "status": "active",
       "observations": [
         {
           "observed_at": "2026-12-23T22:14:40.304956+00:00",
           "price": 75900,
           "mileage": 4251
+        },
+        {
+          "observed_at": "2026-12-25T09:32:44.407082+00:00",
+          "price": 75900,
+          "mileage": 4252
         }
       ],
       "stats": {
         "all_time_low": 75900,
         "all_time_high": 75900,
         "total_drop_pct": 0.0,
-        "n_observations": 1,
+        "n_observations": 2,
         "days_observed": 1
       }
     },
@@ -2360,21 +2299,26 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Morristown",
       "first_seen_at": "2026-12-23T22:14:40.304956+00:00",
-      "current_price": 72400,
-      "current_mileage": 12695,
+      "current_price": 59188,
+      "current_mileage": 12697,
       "status": "active",
       "observations": [
         {
           "observed_at": "2026-12-23T22:14:40.304956+00:00",
           "price": 72400,
           "mileage": 12695
+        },
+        {
+          "observed_at": "2026-12-25T09:32:44.407082+00:00",
+          "price": 59188,
+          "mileage": 12697
         }
       ],
       "stats": {
-        "all_time_low": 72400,
+        "all_time_low": 59188,
         "all_time_high": 72400,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
+        "total_drop_pct": -18.25,
+        "n_observations": 2,
         "days_observed": 1
       }
     },
@@ -2408,7 +2352,7 @@
       "first_seen_at": "2026-12-24T17:14:33.671221+00:00",
       "current_price": 46118,
       "current_mileage": 53072,
-      "status": "reappeared",
+      "status": "active",
       "observations": [
         {
           "observed_at": "2026-12-24T17:14:33.671221+00:00",
