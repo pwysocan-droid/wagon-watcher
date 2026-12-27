@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:05:17.803743+00:00",
+  "generated_at": "2026-12-27T02:29:20.006171+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -1010,34 +1010,6 @@
         "days_observed": 36
       }
     },
-    "W1KZH6AB7PB172971": {
-      "year": 2023,
-      "trim": "E450S4",
-      "dealer": "Mercedes-Benz of Atlanta Northeast",
-      "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 56813,
-      "current_mileage": 30056,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-11-20T18:29:17.756973+00:00",
-          "price": 59967,
-          "mileage": 30056
-        },
-        {
-          "observed_at": "2026-11-24T00:09:13.050336+00:00",
-          "price": 56813,
-          "mileage": 30056
-        }
-      ],
-      "stats": {
-        "all_time_low": 56813,
-        "all_time_high": 59967,
-        "total_drop_pct": -5.26,
-        "n_observations": 2,
-        "days_observed": 36
-      }
-    },
     "W1KLH6FB5SA127766": {
       "year": 2025,
       "trim": "E450S4",
@@ -1289,7 +1261,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1322,7 +1294,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.89,
         "n_observations": 3,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB6SA156998": {
@@ -1345,7 +1317,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB0SA140179": {
@@ -1373,7 +1345,7 @@
         "all_time_high": 74338,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KZH6AB3PB173020": {
@@ -2184,7 +2156,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 14
+        "days_observed": 15
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2217,7 +2189,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 14
+        "days_observed": 15
       }
     },
     "W1KZH6AB3PB169937": {
