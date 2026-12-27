@@ -1,21 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-26** · 05:00 PT snapshot
+**2026-12-27** · 05:00 PT snapshot
 
-`Generated: 2026-12-26T17:29:16Z`
+`Generated: 2026-12-27T17:53:19Z`
 
 ---
 
 ## § Population
 
-**Population:** 34 active (+1 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 35 active (+1 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-- W1KZH6AB4PB170787 — MB Warwick, RI — $48,895 (-$1,000 / -2.00%)
-- W1KZH6AB8PB178892 — MB Indianapolis, IN — $56,251 (-$710 / -1.25%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -47,9 +46,9 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
+- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 8s
 - `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 8s
-- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 10s
-- `…094302` · Loeber Motors, IL · $71,300 · 4,467 mi · fails: price > $68,000 · pct 14s
+- `…094302` · Loeber Motors, IL · $71,300 · 4,467 mi · fails: price > $68,000 · pct 13s
 
 ---
 
@@ -67,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-26T17:29:16Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-27T17:53:19Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
