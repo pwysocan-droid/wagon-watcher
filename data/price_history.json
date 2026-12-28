@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:58:03.938774+00:00",
+  "generated_at": "2026-12-28T07:58:20.978677+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -499,7 +499,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 74
+        "days_observed": 75
       }
     },
     "W1KZH6ABXPB101554": {
@@ -573,7 +573,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Coral Gables",
       "first_seen_at": "2026-10-21T14:51:44.908745+00:00",
-      "current_price": 73899,
+      "current_price": 73895,
       "current_mileage": 15901,
       "status": "active",
       "observations": [
@@ -631,13 +631,18 @@
           "observed_at": "2026-12-22T22:58:20.348598+00:00",
           "price": 73899,
           "mileage": 15901
+        },
+        {
+          "observed_at": "2026-12-28T07:58:16.398859+00:00",
+          "price": 73895,
+          "mileage": 15901
         }
       ],
       "stats": {
         "all_time_low": 73500,
         "all_time_high": 76950,
-        "total_drop_pct": -3.96,
-        "n_observations": 11,
+        "total_drop_pct": -3.97,
+        "n_observations": 12,
         "days_observed": 67
       }
     },
@@ -1416,7 +1421,7 @@
         "all_time_high": 74609,
         "total_drop_pct": -2.81,
         "n_observations": 4,
-        "days_observed": 31
+        "days_observed": 32
       }
     },
     "W1KLH6FB6SA128201": {
@@ -1515,7 +1520,7 @@
         "all_time_high": 72995,
         "total_drop_pct": -1.36,
         "n_observations": 3,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KZH6AB4PB170787": {
@@ -1548,7 +1553,7 @@
         "all_time_high": 50895,
         "total_drop_pct": -3.93,
         "n_observations": 3,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KZH6AB1PB167927": {
@@ -1571,7 +1576,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2021,7 +2026,7 @@
         "all_time_high": 57400,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 21
+        "days_observed": 22
       }
     },
     "W1KLH6FBXSA135278": {
@@ -2090,7 +2095,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 15
+        "days_observed": 16
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2123,7 +2128,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 15
+        "days_observed": 16
       }
     },
     "W1KZH6AB3PB169937": {
@@ -2156,7 +2161,7 @@
         "all_time_high": 61854,
         "total_drop_pct": -1.58,
         "n_observations": 3,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KLH6FB7SA113545": {
@@ -2179,7 +2184,7 @@
         "all_time_high": 75790,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 11
+        "days_observed": 12
       }
     },
     "W1KLH6FB8SA137451": {
@@ -2188,7 +2193,7 @@
       "dealer": "Loeber Motors",
       "first_seen_at": "2026-12-23T22:14:40.304956+00:00",
       "current_price": 75900,
-      "current_mileage": 4252,
+      "current_mileage": 4423,
       "status": "active",
       "observations": [
         {
@@ -2200,13 +2205,18 @@
           "observed_at": "2026-12-25T09:32:44.407082+00:00",
           "price": 75900,
           "mileage": 4252
+        },
+        {
+          "observed_at": "2026-12-28T07:58:16.398859+00:00",
+          "price": 75900,
+          "mileage": 4423
         }
       ],
       "stats": {
         "all_time_low": 75900,
         "all_time_high": 75900,
         "total_drop_pct": 0.0,
-        "n_observations": 2,
+        "n_observations": 3,
         "days_observed": 4
       }
     },
@@ -2289,7 +2299,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Selma",
       "first_seen_at": "2026-12-25T16:52:36.071685+00:00",
-      "current_price": 55545,
+      "current_price": 54945,
       "current_mileage": 26669,
       "status": "active",
       "observations": [
@@ -2302,13 +2312,18 @@
           "observed_at": "2026-12-26T19:44:18.475515+00:00",
           "price": 55545,
           "mileage": 26669
+        },
+        {
+          "observed_at": "2026-12-28T07:58:16.398859+00:00",
+          "price": 54945,
+          "mileage": 26669
         }
       ],
       "stats": {
-        "all_time_low": 55545,
+        "all_time_low": 54945,
         "all_time_high": 55545,
-        "total_drop_pct": 0.0,
-        "n_observations": 2,
+        "total_drop_pct": -1.08,
+        "n_observations": 3,
         "days_observed": 2
       }
     },
