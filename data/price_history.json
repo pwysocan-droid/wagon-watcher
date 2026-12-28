@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:04:30.885700+00:00",
+  "generated_at": "2026-12-28T00:58:03.938774+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -279,7 +279,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 92
+        "days_observed": 93
       }
     },
     "WDDZH6JB3LA707763": {
@@ -1167,7 +1167,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -8.55,
         "n_observations": 8,
-        "days_observed": 34
+        "days_observed": 35
       }
     },
     "W1KZH6AB9PB179128": {
@@ -1223,7 +1223,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1256,7 +1256,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.89,
         "n_observations": 3,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB6SA156998": {
@@ -1279,7 +1279,7 @@
         "all_time_high": 69744,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KZH6AB3PB173020": {
@@ -2133,7 +2133,7 @@
       "first_seen_at": "2026-12-16T03:40:19.841661+00:00",
       "current_price": 60874,
       "current_mileage": 17450,
-      "status": "active",
+      "status": "gone",
       "observations": [
         {
           "observed_at": "2026-12-16T03:40:19.841661+00:00",
@@ -2207,7 +2207,7 @@
         "all_time_high": 75900,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 3
+        "days_observed": 4
       }
     },
     "W1KZH6AB4PB117085": {
@@ -2235,7 +2235,7 @@
         "all_time_high": 72400,
         "total_drop_pct": -18.25,
         "n_observations": 2,
-        "days_observed": 3
+        "days_observed": 4
       }
     },
     "W1KLH6FB9RA070286": {
@@ -2332,7 +2332,7 @@
         "all_time_high": 74789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 1
+        "days_observed": 2
       }
     },
     "W1KLH6FB2RA026100": {
