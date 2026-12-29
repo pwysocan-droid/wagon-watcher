@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:19:48.048286+00:00",
+  "generated_at": "2026-12-29T09:49:10.011840+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -499,7 +499,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 75
+        "days_observed": 76
       }
     },
     "W1KZH6ABXPB101554": {
@@ -1421,7 +1421,7 @@
         "all_time_high": 74609,
         "total_drop_pct": -2.81,
         "n_observations": 4,
-        "days_observed": 32
+        "days_observed": 33
       }
     },
     "W1KLH6FB6SA128201": {
@@ -1520,7 +1520,7 @@
         "all_time_high": 72995,
         "total_drop_pct": -1.36,
         "n_observations": 3,
-        "days_observed": 30
+        "days_observed": 31
       }
     },
     "W1KZH6AB4PB170787": {
@@ -1558,7 +1558,7 @@
         "all_time_high": 50895,
         "total_drop_pct": -5.89,
         "n_observations": 4,
-        "days_observed": 30
+        "days_observed": 31
       }
     },
     "W1KZH6AB1PB167927": {
@@ -1581,7 +1581,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 29
+        "days_observed": 30
       }
     },
     "W1KLH6FB9SA162908": {
@@ -1833,7 +1833,7 @@
         "all_time_high": 65222,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6AB8PB178892": {
@@ -1866,7 +1866,7 @@
         "all_time_high": 56961,
         "total_drop_pct": -1.25,
         "n_observations": 3,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6AB4PB099607": {
@@ -1899,7 +1899,7 @@
         "all_time_high": 59849,
         "total_drop_pct": 0.0,
         "n_observations": 3,
-        "days_observed": 24
+        "days_observed": 25
       }
     },
     "W1KZH6ABXPB168817": {
@@ -2031,7 +2031,7 @@
         "all_time_high": 57400,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 22
+        "days_observed": 23
       }
     },
     "W1KLH6FBXSA135278": {
@@ -2100,7 +2100,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 16
+        "days_observed": 17
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2133,7 +2133,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 16
+        "days_observed": 17
       }
     },
     "W1KZH6AB3PB169937": {
@@ -2166,7 +2166,7 @@
         "all_time_high": 61854,
         "total_drop_pct": -1.58,
         "n_observations": 3,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KLH6FB7SA113545": {
@@ -2189,7 +2189,7 @@
         "all_time_high": 75790,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 12
+        "days_observed": 13
       }
     },
     "W1KLH6FB8SA137451": {
@@ -2283,7 +2283,7 @@
       "first_seen_at": "2026-12-24T17:14:33.671221+00:00",
       "current_price": 46118,
       "current_mileage": 53072,
-      "status": "gone",
+      "status": "reappeared",
       "observations": [
         {
           "observed_at": "2026-12-24T17:14:33.671221+00:00",
@@ -2375,7 +2375,30 @@
         "all_time_high": 76999,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 1
+        "days_observed": 2
+      }
+    },
+    "W1KZH6AB8PB180450": {
+      "year": 2023,
+      "trim": "E450S4",
+      "dealer": "Mercedes-Benz of White Plains",
+      "first_seen_at": "2026-12-29T09:49:04.864334+00:00",
+      "current_price": 54875,
+      "current_mileage": 42530,
+      "status": "active",
+      "observations": [
+        {
+          "observed_at": "2026-12-29T09:49:04.864334+00:00",
+          "price": 54875,
+          "mileage": 42530
+        }
+      ],
+      "stats": {
+        "all_time_low": 54875,
+        "all_time_high": 54875,
+        "total_drop_pct": 0.0,
+        "n_observations": 1,
+        "days_observed": 0
       }
     }
   }
