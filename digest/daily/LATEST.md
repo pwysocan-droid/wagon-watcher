@@ -1,22 +1,21 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-28** · 05:00 PT snapshot
+**2026-12-29** · 05:00 PT snapshot
 
-`Generated: 2026-12-28T22:08:33Z`
+`Generated: 2026-12-29T19:44:24Z`
 
 ---
 
 ## § Population
 
-**Population:** 33 active (-2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 34 active (+1 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-- W1KZH6AB4PB170787 — MB Warwick, RI — $47,895 (-$1,000 / -2.05%)
-- W1KZH6AB3PB178329 — MB Selma, TX — $54,945 (-$600 / -1.08%)
-- W1KLH6FB6RA026262 — MB Coral Gables, FL — $73,895 (-$4 / -0.01%)
+- W1KLH6FB9SA162908 — MB Ontario, CA — $64,982 (-$1,001 / -1.52%)
+- W1KLH6FB4RA004485 — MB Birmingham, AL — $72,998 (-$1,000 / -1.35%)
 
 ---
 
@@ -40,7 +39,7 @@ _No anomalies detected in the last 24h._
 
 ## § Watchlist matches
 
-- W1KLH6FB9SA162908 — MB Ontario, CA — $65,983
+- W1KLH6FB9SA162908 — MB Ontario, CA — $64,982
 
 ---
 
@@ -68,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-28T22:08:33Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-29T19:44:24Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
