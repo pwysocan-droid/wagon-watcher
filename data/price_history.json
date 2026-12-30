@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:27:48.303124+00:00",
+  "generated_at": "2026-12-30T03:39:39.800877+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -28,6 +28,29 @@
         "total_drop_pct": 0.0,
         "n_observations": 2,
         "days_observed": 247
+      }
+    },
+    "W1KLH6FB2RA026291": {
+      "year": 2024,
+      "trim": "E450S4",
+      "dealer": "Autohaus On Edens, LLC",
+      "first_seen_at": "2026-05-06T20:07:22.489014+00:00",
+      "current_price": 79984,
+      "current_mileage": 14012,
+      "status": "reappeared",
+      "observations": [
+        {
+          "observed_at": "2026-05-06T20:07:22.489014+00:00",
+          "price": 79984,
+          "mileage": 14012
+        }
+      ],
+      "stats": {
+        "all_time_low": 79984,
+        "all_time_high": 79984,
+        "total_drop_pct": 0.0,
+        "n_observations": 1,
+        "days_observed": 237
       }
     },
     "W1KZH6AB0PB118184": {
@@ -656,7 +679,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Chantilly",
       "first_seen_at": "2026-10-24T18:43:05.622848+00:00",
-      "current_price": 76995,
+      "current_price": 75995,
       "current_mileage": 5275,
       "status": "active",
       "observations": [
@@ -754,13 +777,18 @@
           "observed_at": "2026-12-22T22:58:20.348598+00:00",
           "price": 76995,
           "mileage": 5275
+        },
+        {
+          "observed_at": "2026-12-30T03:39:33.384860+00:00",
+          "price": 75995,
+          "mileage": 5275
         }
       ],
       "stats": {
         "all_time_low": 74890,
         "all_time_high": 80495,
-        "total_drop_pct": 2.81,
-        "n_observations": 19,
+        "total_drop_pct": 1.48,
+        "n_observations": 20,
         "days_observed": 66
       }
     },
@@ -1238,7 +1266,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 35
+        "days_observed": 36
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1271,7 +1299,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.89,
         "n_observations": 3,
-        "days_observed": 35
+        "days_observed": 36
       }
     },
     "W1KZH6AB3PB173020": {
@@ -1568,7 +1596,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 30
+        "days_observed": 31
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2092,7 +2120,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 17
+        "days_observed": 18
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2125,7 +2153,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 17
+        "days_observed": 18
       }
     },
     "W1KZH6AB3PB169937": {
