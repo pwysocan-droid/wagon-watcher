@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:37:23.108243+00:00",
+  "generated_at": "2026-12-31T00:07:11.333560+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -55,7 +55,7 @@
         "all_time_high": 79984,
         "total_drop_pct": -5.0,
         "n_observations": 2,
-        "days_observed": 237
+        "days_observed": 238
       }
     },
     "W1KZH6AB0PB118184": {
@@ -307,7 +307,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 95
+        "days_observed": 96
       }
     },
     "WDDZH6JB3LA707763": {
@@ -560,7 +560,7 @@
         "all_time_high": 56990,
         "total_drop_pct": -6.32,
         "n_observations": 3,
-        "days_observed": 76
+        "days_observed": 77
       }
     },
     "W1KLH6FB5RA026219": {
@@ -794,7 +794,7 @@
         "all_time_high": 80495,
         "total_drop_pct": 1.48,
         "n_observations": 20,
-        "days_observed": 66
+        "days_observed": 67
       }
     },
     "W1KZH6AB3PB125128": {
@@ -875,34 +875,6 @@
         "all_time_high": 55881,
         "total_drop_pct": -5.18,
         "n_observations": 6,
-        "days_observed": 40
-      }
-    },
-    "W1KZH6AB4NB035791": {
-      "year": 2022,
-      "trim": "E450S4",
-      "dealer": "Park Place Motorcars Fort Worth",
-      "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 53775,
-      "current_mileage": 4808,
-      "status": "gone",
-      "observations": [
-        {
-          "observed_at": "2026-11-20T18:29:17.756973+00:00",
-          "price": 53915,
-          "mileage": 4808
-        },
-        {
-          "observed_at": "2026-11-23T02:57:56.502049+00:00",
-          "price": 53775,
-          "mileage": 4808
-        }
-      ],
-      "stats": {
-        "all_time_low": 53775,
-        "all_time_high": 53915,
-        "total_drop_pct": -0.26,
-        "n_observations": 2,
         "days_observed": 40
       }
     },
@@ -1182,7 +1154,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -8.55,
         "n_observations": 8,
-        "days_observed": 37
+        "days_observed": 38
       }
     },
     "W1KZH6AB9PB179128": {
@@ -2229,7 +2201,7 @@
         "all_time_high": 75900,
         "total_drop_pct": 0.0,
         "n_observations": 3,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KZH6AB4PB117085": {
@@ -2257,7 +2229,7 @@
         "all_time_high": 72400,
         "total_drop_pct": -18.25,
         "n_observations": 2,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KLH6FB9RA070286": {
@@ -2364,7 +2336,7 @@
         "all_time_high": 74789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 4
+        "days_observed": 5
       }
     },
     "W1KLH6FB2RA026100": {
