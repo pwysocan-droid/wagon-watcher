@@ -1,24 +1,20 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-30** · 05:00 PT snapshot
+**2026-12-31** · 05:00 PT snapshot
 
-`Generated: 2026-12-30T19:12:08Z`
+`Generated: 2026-12-31T19:38:56Z`
 
 ---
 
 ## § Population
 
-**Population:** 35 active (no change since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 37 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-- W1KLH6FB2RA026291 — Autohaus On Edens, IL — $75,984 (-$4,000 / -5.00%)
-- W1KLH6FBXSA136771 — MB West Chester, PA — $72,481 (-$1,000 / -1.36%)
-- W1KLH6FB3TA197445 — MB Chantilly, VA — $75,995 (-$1,000 / -1.30%)
-- W1KLH6FB7RA026187 — MB West Chester, PA — $80,881 (-$600 / -0.74%)
-- W1KZH6AB4NB030543 — MB Wappingers Falls, NY — $45,977 (-$141 / -0.31%)
+_No price moves vs. start of today (UTC)._
 
 ---
 
@@ -70,7 +66,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-30T19:12:08Z`
+`mb-wagon-watcher · digest_daily.py · 2026-12-31T19:38:56Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
