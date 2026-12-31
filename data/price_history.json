@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:07:07.507505+00:00",
+  "generated_at": "2026-12-31T14:22:52.441793+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -173,7 +173,7 @@
         "all_time_high": 50987,
         "total_drop_pct": -12.07,
         "n_observations": 20,
-        "days_observed": 200
+        "days_observed": 201
       }
     },
     "W1KLH6FB9SA151505": {
@@ -221,7 +221,7 @@
         "all_time_high": 78939,
         "total_drop_pct": -6.83,
         "n_observations": 6,
-        "days_observed": 116
+        "days_observed": 117
       }
     },
     "W1KZH6AB5PB149060": {
@@ -350,7 +350,7 @@
         "all_time_high": 43690,
         "total_drop_pct": -0.69,
         "n_observations": 5,
-        "days_observed": 85
+        "days_observed": 86
       }
     },
     "W1KZH6AB4PB178727": {
@@ -527,7 +527,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 77
+        "days_observed": 78
       }
     },
     "W1KZH6ABXPB101554": {
@@ -1182,7 +1182,7 @@
         "all_time_high": 56790,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 37
+        "days_observed": 38
       }
     },
     "W1KZH6AB1PB138234": {
@@ -1281,7 +1281,7 @@
         "all_time_high": 57995,
         "total_drop_pct": -1.72,
         "n_observations": 4,
-        "days_observed": 36
+        "days_observed": 37
       }
     },
     "W1KZH6AB8PB099562": {
@@ -1309,7 +1309,7 @@
         "all_time_high": 52000,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 36
+        "days_observed": 37
       }
     },
     "W1KZH6AB9PB123187": {
@@ -1342,7 +1342,7 @@
         "all_time_high": 57991,
         "total_drop_pct": -1.71,
         "n_observations": 3,
-        "days_observed": 35
+        "days_observed": 36
       }
     },
     "W1KLH6FB0SA168886": {
@@ -1578,7 +1578,7 @@
         "all_time_high": 67984,
         "total_drop_pct": -4.42,
         "n_observations": 4,
-        "days_observed": 31
+        "days_observed": 32
       }
     },
     "W1KLH6FB3RA026297": {
@@ -1611,7 +1611,7 @@
         "all_time_high": 75500,
         "total_drop_pct": 0.0,
         "n_observations": 3,
-        "days_observed": 31
+        "days_observed": 32
       }
     },
     "W1KZH6AB9NB029730": {
@@ -1639,7 +1639,7 @@
         "all_time_high": 56990,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FB5SA094302": {
@@ -1667,7 +1667,7 @@
         "all_time_high": 71900,
         "total_drop_pct": -0.83,
         "n_observations": 2,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FB0SA137606": {
@@ -1690,7 +1690,7 @@
         "all_time_high": 71981,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FBXSA136771": {
@@ -1723,7 +1723,7 @@
         "all_time_high": 73881,
         "total_drop_pct": -1.89,
         "n_observations": 3,
-        "days_observed": 28
+        "days_observed": 29
       }
     },
     "W1KLH6FBXSA162822": {
@@ -1751,7 +1751,7 @@
         "all_time_high": 78147,
         "total_drop_pct": -1.08,
         "n_observations": 2,
-        "days_observed": 27
+        "days_observed": 28
       }
     },
     "W1KLH6FB7RA026187": {
@@ -1784,7 +1784,7 @@
         "all_time_high": 81981,
         "total_drop_pct": -1.34,
         "n_observations": 3,
-        "days_observed": 27
+        "days_observed": 28
       }
     },
     "W1KLH6FB5SA095059": {
@@ -1807,7 +1807,7 @@
         "all_time_high": 65222,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB8PB178892": {
@@ -1840,7 +1840,7 @@
         "all_time_high": 56961,
         "total_drop_pct": -1.25,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6AB4PB099607": {
@@ -1873,7 +1873,7 @@
         "all_time_high": 59849,
         "total_drop_pct": 0.0,
         "n_observations": 3,
-        "days_observed": 26
+        "days_observed": 27
       }
     },
     "W1KZH6ABXPB168817": {
@@ -2252,7 +2252,7 @@
         "all_time_high": 73398,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KZH6AB4NB030543": {
@@ -2359,7 +2359,7 @@
         "all_time_high": 76999,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 3
+        "days_observed": 4
       }
     },
     "W1KZH6AB8PB180450": {
@@ -2382,7 +2382,7 @@
         "all_time_high": 54875,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 1
+        "days_observed": 2
       }
     }
   }
