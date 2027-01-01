@@ -1,20 +1,21 @@
 # mb-wagon-watcher · daily digest
 
-**2026-12-31** · 05:00 PT snapshot
+**2027-01-01** · 05:00 PT snapshot
 
-`Generated: 2026-12-31T19:38:56Z`
+`Generated: 2027-01-01T19:35:40Z`
 
 ---
 
 ## § Population
 
-**Population:** 37 active (+2 net since yesterday) · 1 watchlist match · 1 actionable
+**Population:** 37 active (no change since yesterday) · 1 watchlist match · 1 actionable
 
 ---
 
 ## § Movers
 
-_No price moves vs. start of today (UTC)._
+- W1KLH6FB9SA162908 — MB Ontario, CA — $63,982 (-$1,000 / -1.54%)
+- W1KLH6FB6RA026262 — MB Coral Gables, FL — $72,990 (-$510 / -0.69%)
 
 ---
 
@@ -38,7 +39,7 @@ _No anomalies detected in the last 24h._
 
 ## § Watchlist matches
 
-- W1KLH6FB9SA162908 — MB Ontario, CA — $64,982
+- W1KLH6FB9SA162908 — MB Ontario, CA — $63,982
 
 ---
 
@@ -46,8 +47,8 @@ _No anomalies detected in the last 24h._
 
 _Fails exactly one hard criterion, priced ≤15th pct. Surface only — criteria stand._
 
-- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 7s
-- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 8s
+- `…113569` · MB Northlake, NC · $64,919 · 22,735 mi · fails: miles > 15,000 · pct 6s
+- `…135278` · Calstar Motors, Inc., CA · $69,789 · 6,240 mi · fails: price > $68,000 · pct 7s
 - `…094302` · Loeber Motors, IL · $71,300 · 4,467 mi · fails: price > $68,000 · pct 12s
 
 ---
@@ -66,7 +67,7 @@ Open decisions today:
 
 ---
 
-`mb-wagon-watcher · digest_daily.py · 2026-12-31T19:38:56Z`
+`mb-wagon-watcher · digest_daily.py · 2027-01-01T19:35:40Z`
 
 _To annotate a VIN: edit `config/vin_annotations.json`._  
 _To disqualify a VIN: edit `config/disqualified_vins.json`._  
