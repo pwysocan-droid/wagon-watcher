@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:45:55.041139+00:00",
+  "generated_at": "2027-01-01T22:55:57.025420+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -55,7 +55,7 @@
         "all_time_high": 79984,
         "total_drop_pct": -5.0,
         "n_observations": 2,
-        "days_observed": 239
+        "days_observed": 240
       }
     },
     "W1KZH6AB0PB118184": {
@@ -307,7 +307,7 @@
         "all_time_high": 54494,
         "total_drop_pct": -6.6,
         "n_observations": 6,
-        "days_observed": 97
+        "days_observed": 98
       }
     },
     "WDDZH6JB3LA707763": {
@@ -494,7 +494,7 @@
         "all_time_high": 84995,
         "total_drop_pct": -2.95,
         "n_observations": 3,
-        "days_observed": 79
+        "days_observed": 80
       }
     },
     "W1KLH6FB8RA026201": {
@@ -560,7 +560,7 @@
         "all_time_high": 56990,
         "total_drop_pct": -6.32,
         "n_observations": 3,
-        "days_observed": 78
+        "days_observed": 79
       }
     },
     "W1KLH6FB5RA026219": {
@@ -799,7 +799,7 @@
         "all_time_high": 80495,
         "total_drop_pct": 1.48,
         "n_observations": 20,
-        "days_observed": 68
+        "days_observed": 69
       }
     },
     "W1KZH6AB3PB125128": {
@@ -832,7 +832,7 @@
         "all_time_high": 52798,
         "total_drop_pct": -0.45,
         "n_observations": 3,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KZH6ABXPB167117": {
@@ -840,7 +840,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Pleasanton",
       "first_seen_at": "2026-11-20T18:29:17.756973+00:00",
-      "current_price": 52986,
+      "current_price": 51477,
       "current_mileage": 41642,
       "status": "active",
       "observations": [
@@ -873,14 +873,19 @@
           "observed_at": "2026-12-23T10:37:02.972384+00:00",
           "price": 52986,
           "mileage": 41642
+        },
+        {
+          "observed_at": "2027-01-01T22:55:49.835482+00:00",
+          "price": 51477,
+          "mileage": 41642
         }
       ],
       "stats": {
-        "all_time_low": 52986,
+        "all_time_low": 51477,
         "all_time_high": 55881,
-        "total_drop_pct": -5.18,
-        "n_observations": 6,
-        "days_observed": 41
+        "total_drop_pct": -7.88,
+        "n_observations": 7,
+        "days_observed": 42
       }
     },
     "W1KLH6FB4RA004485": {
@@ -933,7 +938,7 @@
         "all_time_high": 77998,
         "total_drop_pct": -6.41,
         "n_observations": 7,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KLH6FB5SA127766": {
@@ -956,7 +961,7 @@
         "all_time_high": 73990,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KLH6FB5SA129436": {
@@ -979,7 +984,7 @@
         "all_time_high": 66974,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KLH6FB2RA026193": {
@@ -1012,7 +1017,7 @@
         "all_time_high": 81498,
         "total_drop_pct": -5.22,
         "n_observations": 3,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KZH6AB5PB170393": {
@@ -1045,7 +1050,7 @@
         "all_time_high": 55000,
         "total_drop_pct": 0.03,
         "n_observations": 3,
-        "days_observed": 41
+        "days_observed": 42
       }
     },
     "W1KLH6FBXSA113569": {
@@ -1103,7 +1108,7 @@
         "all_time_high": 70990,
         "total_drop_pct": -8.55,
         "n_observations": 8,
-        "days_observed": 39
+        "days_observed": 40
       }
     },
     "W1KZH6AB9PB179128": {
@@ -1992,7 +1997,7 @@
         "all_time_high": 69789,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 21
+        "days_observed": 22
       }
     },
     "W1KZH6AB2MA974927": {
@@ -2015,7 +2020,7 @@
         "all_time_high": 44994,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 21
+        "days_observed": 22
       }
     },
     "W1KZH6AB7PB149271": {
@@ -2165,7 +2170,7 @@
         "all_time_high": 75900,
         "total_drop_pct": 0.0,
         "n_observations": 3,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KZH6AB4PB117085": {
@@ -2193,7 +2198,7 @@
         "all_time_high": 72400,
         "total_drop_pct": -18.25,
         "n_observations": 2,
-        "days_observed": 8
+        "days_observed": 9
       }
     },
     "W1KLH6FB9RA070286": {
@@ -2310,7 +2315,7 @@
         "all_time_high": 74789,
         "total_drop_pct": 0.0,
         "n_observations": 2,
-        "days_observed": 6
+        "days_observed": 7
       }
     },
     "W1KLH6FB2RA026100": {
@@ -2352,7 +2357,7 @@
       "dealer": "Mercedes-Benz of White Plains",
       "first_seen_at": "2026-12-29T09:49:04.864334+00:00",
       "current_price": 54875,
-      "current_mileage": 42531,
+      "current_mileage": 42551,
       "status": "active",
       "observations": [
         {
@@ -2364,13 +2369,18 @@
           "observed_at": "2026-12-31T20:58:56.335331+00:00",
           "price": 54875,
           "mileage": 42531
+        },
+        {
+          "observed_at": "2027-01-01T22:55:49.835482+00:00",
+          "price": 54875,
+          "mileage": 42551
         }
       ],
       "stats": {
         "all_time_low": 54875,
         "all_time_high": 54875,
         "total_drop_pct": 0.0,
-        "n_observations": 2,
+        "n_observations": 3,
         "days_observed": 3
       }
     },
@@ -2407,7 +2417,7 @@
       "trim": "E450S4",
       "dealer": "Mercedes-Benz of Burlington",
       "first_seen_at": "2026-12-31T06:06:58.886844+00:00",
-      "current_price": 50994,
+      "current_price": 49994,
       "current_mileage": 39139,
       "status": "active",
       "observations": [
@@ -2415,13 +2425,18 @@
           "observed_at": "2026-12-31T20:58:56.335331+00:00",
           "price": 50994,
           "mileage": 39139
+        },
+        {
+          "observed_at": "2027-01-01T22:55:49.835482+00:00",
+          "price": 49994,
+          "mileage": 39139
         }
       ],
       "stats": {
-        "all_time_low": 50994,
+        "all_time_low": 49994,
         "all_time_high": 50994,
-        "total_drop_pct": 0.0,
-        "n_observations": 1,
+        "total_drop_pct": -1.96,
+        "n_observations": 2,
         "days_observed": 1
       }
     }
