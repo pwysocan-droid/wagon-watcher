@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:55:57.025420+00:00",
+  "generated_at": "2027-01-02T03:20:51.994490+00:00",
   "schema_version": 1,
   "vins": {
     "W1KLH6FB4SA129881": {
@@ -1164,7 +1164,7 @@
         "all_time_high": 56667,
         "total_drop_pct": -1.39,
         "n_observations": 2,
-        "days_observed": 38
+        "days_observed": 39
       }
     },
     "W1KZH6AB2PB177513": {
@@ -1197,7 +1197,7 @@
         "all_time_high": 56587,
         "total_drop_pct": -0.89,
         "n_observations": 3,
-        "days_observed": 38
+        "days_observed": 39
       }
     },
     "W1KZH6AB3PB173020": {
@@ -1494,7 +1494,7 @@
         "all_time_high": 63995,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 33
+        "days_observed": 34
       }
     },
     "W1KLH6FB9SA162908": {
@@ -2043,7 +2043,7 @@
         "all_time_high": 62894,
         "total_drop_pct": 0.0,
         "n_observations": 1,
-        "days_observed": 20
+        "days_observed": 21
       }
     },
     "W1KLH6FB3SA114367": {
@@ -2076,7 +2076,7 @@
         "all_time_high": 69945,
         "total_drop_pct": -1.95,
         "n_observations": 3,
-        "days_observed": 20
+        "days_observed": 21
       }
     },
     "W1KZH6AB3PB169937": {
